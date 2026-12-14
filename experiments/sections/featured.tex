@@ -1,0 +1,329 @@
+\subsection{Two-layer reconstruction on BoolQ}
+\label{sec:boolq-reconstruction}
+
+We train both layers of \eqref{eq:quiver-predictor}. A ratio of framing
+entries at the second vertex plays the role of the slope in Figure~\ref{fig:mechanism}.
+
+\paragraph{Data and task.}
+For each BoolQ passage--question pair \citep{clark2019boolq}, we omit
+the answer and take the last prompt token's 896-dimensional hidden vector
+from a frozen Qwen2.5-0.5B-Instruct model \citep{qwen25instruct}.
+We center the vectors, project onto the first $n$ directions of one random
+orthonormal system and divide by the root mean square of all projected
+fitting entries. Both mean and scale use only the 7,544 fitting pairs.
+We tune on 1,883 pairs and evaluate on 3,270 development pairs, of which
+776 share a normalized passage with the fitting set. The target is the
+projected vector itself. We train and evaluate by mean squared error (MSE) per coordinate.
+
+The two framings receive the first and last $n/2$ coordinates.
+We fix the recorded projection (see Corollary~\ref{cor:generic-projection}
+for fresh projections). For $n=4$ we learn a line $L\subset\R^2$ and a line
+$W\subset L\oplus\R^2$, with lifted frames on $S^1\times S^2$.
+In run 16 the framings are $v=(z,1)$ and $b=(-w,1)$ in the initial
+chart. With arrow coefficient $a$, we have $L=[z:1]$ and
+$W=[az:a:-w:1]$. The sign convention $w=-b_1/b_2$ preserves
+the Euclidean metric.
+
+\paragraph{A region that guarantees divergence.}
+We selected run 16 after inspecting the results. Using the fitting data
+alone, we verified the inequalities in Appendix~\ref{app:boolq-proof} for
+\begin{equation}
+\label{eq:boolq-region}
+\begin{aligned}
+ B=\{(z,a,w):\ &.09\le z\le .70,\quad .740-.700z\le a\le .640+.750z,\\
+ &.665+.480z\le w\le .610+2.200z\},\\
+ T=\{(z,a,w):\ &z\ge .70,\quad a\ge0,\quad w\ge1\}.
+\end{aligned}
+\end{equation}
+We verify membership before rounding the two triples for display.
+\[
+ \underbrace{(.095395,.680931,.715969)}_{\text{initial condition of run 16}}\in B,\qquad
+ \underbrace{(4.443859,1.920800,9.221592)}_{\text{fixed-chart SGD at step }20{,}000}\in T .
+\]
+
+\begin{corollary}[Two flows from the same BoolQ model]
+\label{cor:boolq-flow}
+For the four-coordinate fitting loss, $B\cup T$ is forward invariant
+under Euclidean gradient flow. Every such flow starting there reaches
+$T$ in finite time and satisfies $b_1/b_2\to-\infty$. At each accumulation
+point of the models the loss has directional derivative at most $-.095$
+in some unit direction for the path metric. From either recorded triple,
+gradient flow in the path metric crosses $b_2=0$ in finite time.
+\end{corollary}
+\begin{proof}
+Appendix~\ref{app:boolq-proof} verifies entry into $T$, its invariance
+and the two gradient signs of Proposition~\ref{prop:tree-divergence}(i)
+for the free root entries $(a,-w)$. The proposition gives $w\to+\infty$.
+The appendix bounds the derivative at every accumulation point and
+verifies crossing from the two recorded triples using a separate
+invariant region for compact flow.
+\end{proof}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.93\linewidth]{paper_figures/boolq_divergence.pdf}
+\caption{For BoolQ run 16, panels (a) and (b) show the first 50 updates
+in two projections of~\eqref{eq:boolq-region}. The bounds must hold at
+the same $z$. Panel (c) tracks $b_1/b_2=-w$. After the restart at
+step 20,000, panel (d) shows $b_2/b_1$ changing sign after 10 steps of
+path-metric SGD and 21 of Euclidean SGD with chart switching.}
+\label{fig:boolq-divergence}
+\end{figure}
+
+\begin{proposition}[Initialization on BoolQ]
+\label{prop:boolq-probability}
+Fix the four-coordinate fitting data and the recorded projection.
+Draw independent standard Gaussian vectors $G\in\R^2$ and $H\in\R^3$.
+Set $q=G/\|G\|$. Choose the largest component $q_j$ in magnitude as
+the first denominator, then the largest component in magnitude of
+$(q_jH_1,H_2,H_3)$ as the second.
+The probability $p_B$ of choosing the chart of run 16 and starting
+in $B\cup T$ satisfies
+\[
+ .00034887<p_B<.00034941 .
+\]
+Consequently the probability of divergence under Euclidean gradient
+flow is at least $p_B$.
+\end{proposition}
+
+The pivot rule gives $|w|<1$ almost surely, excluding $T$ at initialization.
+Appendix~\ref{app:boolq-probability} gives $p_B\approx0.0349\%$.
+We selected $B$ after inspecting run 16, so $1/16$ does not estimate $p_B$.
+
+\paragraph{Stochastic training.}
+We compare Euclidean SGD in fixed and switching charts with SGD in
+the path metric, implemented in switching charts and on lifted spheres.
+The four methods share initial models and minibatches of 128 independent
+uniform draws with replacement. We use
+$\eta_j=\eta_0(1+j/1000)^{-3/4}$, $j\ge0$, and tune $\eta_0$ separately
+for each update rule (Appendix~\ref{app:boolq-protocol}). For both path-metric implementations,
+smooth losses on compact frames, a finite sample set, unbiased sampling
+and globally defined normalization give almost-sure loss convergence
+and vanishing gradient norm by the \ConvThm{}.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Dimension & Fixed & Switching & Compact & Reduction & Wins\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Separate tuning, 20,000 updates}}\\
+32 (primary) & .724751 & .722609 & .722650 & $.299\%$ & 14/16\\
+64 (primary) & .712873 & .708861 & .708886 & $.541\%$ & 16/16\\
+4 (exploratory) & .544026 & .543995 & .544026 & $-.001\%$ & 7/16\\
+8 (exploratory) & .663292 & .662329 & .662300 & $.150\%$ & 9/16\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Selected restarts, 100,000 total updates}}\\
+4, run 15 & .557898 & .543978 & .543993 & $2.49\%$ & \\
+4, run 16 & .633067 & .544033 & .544061 & $14.06\%$ & \\
+8, run 2 & .687501 & .662216 & .662286 & $3.67\%$ & \\
+8, run 4 & .673166 & .662050 & .661966 & $1.66\%$ & \\
+8, run 14 & .680952 & .662044 & .661991 & $2.78\%$ & \\
+\bottomrule
+\end{tabular}
+\caption{Held-out BoolQ MSE. The upper rows give medians over 16 initial
+conditions. The lower rows show individual continuations. Fixed and Switching use
+Euclidean gradients. Compact denotes both path-metric methods, whose
+predictions agree within $10^{-13}$ entrywise. We compute the reduction
+$100(1-\mathrm{MSE}_{\rm compact}/\mathrm{MSE}_{\rm fixed})\%$ for each
+pair before taking medians. Wins count pairs in which Compact has lower MSE than Fixed.}
+\label{tab:boolq-reconstruction}
+\end{table}
+
+In both primary dimensions, Switching had the lowest median MSE,
+closely followed by Compact.
+At $n=4$, the median relative reduction in held-out MSE across 16
+initializations was $-0.001\%$ at step 20,000
+(Table~\ref{tab:boolq-reconstruction}). For 14 initial conditions the relative change in MSE was less than
+$.06\%$ in magnitude. In runs 15 and 16, compact SGD reduced MSE by
+$3.07\%$ and $14.68\%$, respectively, at step 20,000. In run 16 the
+two fixed-chart projectors $P_L,P_W$ moved $1.344$ and $1.201$ from
+initialization in Frobenius norm.
+Fixed-chart SGD entered $T$ at step 36
+and stayed there through step 100,000 (Figure~\ref{fig:boolq-divergence}).
+The ratio $b_1/b_2$ fell from $-9.222$ at step 20,000 to $-11.474$.
+Appendix~\ref{app:boolq-sgd} proves almost-sure divergence on the event
+of eventually remaining in $T$. The probability of this event is unknown.
+
+\paragraph{Continuing from the same predictor.}
+After inspecting the results, we continued all fixed-chart runs at
+$n=4,8$ where, at step 20,000, the path-gradient norm was at least
+$.05$ and
+$(\|v\|^2+a^2+\|b\|^2)^{1/2}$ had grown by at least $20\%$.
+All branches started at the fixed-chart checkpoint, shared subsequent
+batches and retained its $\eta_0$ and step counter.
+
+At the checkpoint of run 16, the ratio $b_2/b_1$ of the second layer's framing weights was
+$-.10844$. After 200 more updates it reached $.67180$ with path-metric
+SGD, $.54506$ with Euclidean switching and $-.10828$ with fixed-chart SGD.
+For this selected checkpoint, Euclidean switching and both path-metric
+methods each reduced held-out MSE by $14.06\%$ (rounded) relative to
+continued fixed-chart SGD at 100,000 total steps.
+
+\subsection{Reconstructing hidden vectors on \texorpdfstring{$\Gr(64,128)$}{Gr(64,128)}}
+\label{sec:gr64}
+
+Does switching also help when the optimum has finite chart coordinates?
+We compare two choices of axes for the same subspaces. We take hidden
+vectors $h\in\R^{128}$ from six frozen next-byte predictors, three each
+for \href{https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt}{Tiny Shakespeare}
+and WikiText-2 \citep{merity2017}. Per corpus we
+reuse 8,192 training, 4,096 validation and 16,384 test contexts.
+Prior use of the test contexts makes this comparison exploratory.
+Let $\mu,C$ be the training mean and covariance with divisor $N=8{,}192$.
+For a basis $Q$ of 64 orthonormal columns spanning $V$, the frame $Q^\top$ encodes $h$ as
+$Q^\top(h-\mu)$. With $P_V=QQ^\top$, reconstruction and training MSE are
+\begin{equation}
+ \widehat h=\mu+P_V(h-\mu),\qquad
+ L(V)=\frac{1}{128N}\sum_i\|h_i-\widehat h_i\|^2
+     =\frac{\tr C-\tr(CP_V)}{128}.
+ \label{eq:gr64-loss}
+\end{equation}
+
+\paragraph{Paired principal directions.}
+We order the principal directions $u_i$ of $C$ by decreasing variance.
+We sample four sets of independent uniform line angles and reuse them
+across the six predictors. Each initial subspace is the direct sum of
+one line per plane spanned by $u_{2j-1},u_{2j}$. In principal component
+analysis (PCA) coordinates we use these axes or rotate them by $\pi/8$
+within each plane. We choose the axis along which the initial line has
+the larger absolute component as its pivot. We then train all 4,096
+entries of the graph matrix $X$. The optimum $V_*=\operatorname{span}
+(u_1,\ldots,u_{64})$ contains both directions in the first 32 planes
+and none in the others. Its pivot projection has rank 32, so approaching
+$V_*$ forces $\|X\|_F\to\infty$. We can prove divergence without
+assuming convergence to $V_*$.
+
+\begin{corollary}[Divergence in paired principal coordinates]
+\label{cor:gr64}
+Let $L(V)=(\tr C-\tr(CP_V))/(2r)$ on $\Gr(r,2r)$, $r\ge2$.
+Suppose $C$ has eigenvalues $\lambda_1>\cdots>\lambda_{2r}\ge0$
+and the chart uses one pivot from an orthonormal basis of each plane
+spanned by consecutive pairs of eigenvectors.
+For $\ell(X)=L(V(X))$, the open set
+$\{\ell<b\}$, $b=(2r)^{-1}\sum_{j=1}^r\lambda_{2j}$, is nonempty.
+Euclidean gradient flow from every matrix in this set diverges in norm.
+\end{corollary}
+For all six covariances we verified distinct eigenvalues and $b>.231901$.
+All 96 matrices saved after fixed-chart SGD or Adam \citep{kingma2015}
+across 24 initial conditions and two orientations satisfy $\ell(X)<.064533$ in the
+charts of the \emph{exact} principal directions of the stored data
+(Appendix~\ref{app:gr64}). Euclidean gradient flow restarted from
+each matrix in these exact coordinates therefore diverges.
+
+\paragraph{How often do the weights diverge?}
+Part~(iii) of the \DivThm{} gives an almost-sure conclusion for
+random matrices. For individual matrices, sums of squared weights
+give an additional test that can succeed even when $\ell>b$.
+
+\begin{proposition}[Divergence in a fixed graph chart]
+\label{prop:gr64-matrix}
+Let the covariance $C$ have distinct eigenvalues and let
+$L(V)=(\tr C-\tr(CP_V))/n$ on $\Gr(k,n)$. If the span of the leading
+$k$ eigenvectors lies outside the chart, Euclidean gradient flow diverges
+in norm almost surely under any initialization with a joint density on
+all entries of $X$.
+
+In the paired charts of Corollary~\ref{cor:gr64}, we order both the pivot
+and remaining axes by pair. Divergence holds from every $X$ satisfying
+\[
+ \max_{1\le k<r} S_k(X)>0,\qquad
+ S_k(X)=\sum_{i\le k<j}(X_{ij}^2-X_{ji}^2).
+\]
+This event has probability $1-1/r$ if the joint density is invariant
+under simultaneous cyclic permutation of the rows and columns.
+\end{proposition}
+
+For independent identically distributed Gaussian entries of positive
+variance the test thus certifies $98.4375\%$ of initial matrices at $r=64$.
+Our experiment instead draws only 64 angles. Its initial $X$ is diagonal,
+so all $S_k$ vanish and $\ell(X)\ge b$. Exact full gradient flow
+preserves diagonality. It therefore retains one line per plane and
+cannot reach $V_*$. We can still compute the exact divergence probability.
+
+\begin{proposition}[One random line per pair]
+\label{prop:gr64-angles}
+In Corollary~\ref{cor:gr64}, let the initial line angles in the principal
+planes be independent and uniform modulo $\pi$. We rotate the axes in
+each plane by $\tau\in[0,\pi/4)$ and fix the pivot at the larger absolute
+component of the initial line. If $p_\tau$ denotes the probability that
+the slope in a given plane diverges under Euclidean gradient flow of $\ell$, then
+\[
+ \mathbb P(\|X(t)\|_F\to\infty)=1-(1-p_\tau)^r,\qquad
+ p_0=\tfrac12,\qquad p_\tau=\tfrac14-\tau/\pi\quad(0<\tau<\pi/4).
+\]
+\end{proposition}
+
+At $r=64$ the probability of at least one divergent slope is $1-2^{-64}$ without rotation and
+$1-(7/8)^{64}\approx99.9806\%$ after rotation by $\pi/8$.
+For a divergent slope in the first case, the missing line minimizes
+the loss in its plane. In the second case, angular gradient flow crosses
+the missing line in finite time and further reduces the loss.
+Appendix~\ref{app:paired-probability} proves all three results and
+checks the initial angles. These conclusions concern exact principal
+directions and the full gradient. Rounding may change the pivot rank,
+and minibatches can mix the planes, so the results leave the eventual
+behavior of the fixed-chart stochastic runs open.
+
+\paragraph{Original neuron coordinates.}
+We select 64 pivot entries of $h-\mu$ in the original neuron basis
+by pivoted QR and row swaps. Let $A$ and $B$ denote the pivot
+and remaining rows, respectively, of a basis matrix for $V_*$.
+Appendix~\ref{app:gr64} verifies that $A$ is invertible for all 24
+choices of initial chart.
+The computed Frobenius norms of $X_*=BA^{-1}$ range from $71.3$ to $861.5$
+(median $155.3$), while fixed SGD ends between $27.8$ and $31.3$.
+For unit singular vectors $u,v$ corresponding to $\|X\|_2$,
+\eqref{eq:grassmann-monitor-metric} gives
+$\|uv^\top\|_{g_X}=(1+\|X\|_2^2)^{-1}$. A unit coordinate step in
+this direction can therefore have very small first-order effect
+on the subspace.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.96\linewidth]{paper_figures/gr64_reconstruction.pdf}
+\caption{The curves show the mean Frobenius norm in the current chart
+over 24 initial conditions. In (a) we first average the two PCA orientations
+for each initial condition. The band in (b) gives the range of optimal
+norms in the initial neuron charts. A switch can change the norm while
+preserving the subspace.}
+\label{fig:gr64}
+\end{figure}
+
+\begin{table}[!htb]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{PCA coordinates}&\multicolumn{2}{c}{Neuron coordinates}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & Shakespeare & WikiText-2 & Shakespeare & WikiText-2\\
+\midrule
+Fixed SGD & .067029 & .060227 & .065973 & .059170 \\
+Fixed Adam & .065101 & .058205 & .065536 & .058721 \\
+Switching SGD & .064114 & .057319 & .064271 & .057537 \\
+Switching at fixed SGD rate & .064206 & .057399 & .064271 & .057537 \\
+Intrinsic charts or lifted frames & .063814 & .057070 & .063814 & .057070 \\
+Direct PCA & .063700 & .056933 & .063700 & .056933 \\
+\bottomrule
+\end{tabular}
+\caption{We report test MSE per hidden coordinate after 12,000 updates.
+For PCA coordinates we first average the two orientations for each
+initial condition. We then average over four initial conditions per
+predictor and three predictors per corpus. Direct PCA minimizes training MSE.}
+\label{tab:gr64}
+\end{table}
+
+\paragraph{Matched comparisons.}
+With common initial projectors and minibatches, intrinsic SGD
+reduced test MSE relative to fixed SGD for all 24 initial conditions
+in both coordinate systems
+(Table~\ref{tab:gr64}). The reductions in mean MSE on Shakespeare and WikiText-2
+were $4.80\%$ and $5.24\%$ in PCA coordinates and $3.27\%$ and $3.55\%$
+in neuron coordinates. At the fixed SGD rate, three or four switches
+in PCA charts reduced MSE by $4.21\%$ and $4.70\%$. A single switch in
+neuron charts reduced it by $2.58\%$ and $2.76\%$. In PCA charts the mean
+norm rose from $4.22$ to $40.51$ for fixed SGD and $206.11$ for Adam
+(Figure~\ref{fig:gr64}), even though Adam attained lower error.

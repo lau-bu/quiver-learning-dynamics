@@ -1,0 +1,7 @@
+{
+  "tokens_sha256": "b202e223175c46c6dab4048a75104a6865e31e30956d61469ec6d27399a1c79b",
+  "maximum_length": 512,
+  "truncated_passages": 27,
+  "prompt": "Passage: {passage}\nQuestion: {question}\nAnswer (yes or no):",
+  "labels_in_prompt": false
+}

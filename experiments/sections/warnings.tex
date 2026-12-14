@@ -1,0 +1,254 @@
+\section{Divergence certificates and statistical warnings}
+\label{sec:divergence-diagnostic}
+
+Part~(i) of the \DivThm{} proves divergence of the norm. Which
+coordinate diverges, and can we detect its growth during training?
+We call a sufficient condition for divergence a \emph{certificate}.
+A \emph{warning} tests for outward drift at the current model, meaning
+a positive expected increment in a signed coordinate $w=\sigma X_j$.
+
+\subsection{Divergence of a specified coordinate}
+
+Let $X\in\R^p$ list all trainable chart entries, $L\in C^1(\R^p)$,
+$w(X)=\sigma X_j$ for a fixed sign $\sigma\in\{-1,1\}$, and
+$S\subset\R^p$ be closed. Suppose that throughout $S$
+\begin{equation}
+ w(X)\ge0,\qquad a(X):=-\sigma\partial_j L(X)
+ \ge \frac{c}{1+w(X)^2},\qquad c>0.
+ \label{eq:coordinate-outward-drift}
+\end{equation}
+For a global Euclidean gradient flow remaining in $S$, differentiation
+gives $\frac{d}{dt}(w+w^3/3)\ge c$, so $w(t)\to+\infty$.
+For SGD we must control exit under the sampled updates themselves.
+
+\begin{proposition}[Divergence of a specified SGD coordinate]
+\label{prop:coordinate-sgd-divergence}
+Under \eqref{eq:coordinate-outward-drift}, let $X_0\in S$ almost surely
+and let $\tau=\inf\{k\ge0:X_k\notin S\}$, with $\inf\varnothing=\infty$.
+For $k<\tau$, let $X_{k+1}=X_k-\eta_k(\nabla L(X_k)+\xi_{k+1})$
+with deterministic $\eta_k>0$, $\sum_k\eta_k=\infty$ and
+$\sum_k\eta_k^2<\infty$. Relative to a filtration $(\mathcal F_k)$,
+let $X_k,\xi_{k+1}$ be measurable at times $k,k+1$ respectively.
+Suppose $\zeta_{k+1}=\mathbf1_{\{k<\tau\}}\xi_{k+1,j}$ has conditional
+mean zero and conditional second moment bounded by a constant $v<\infty$
+given $\mathcal F_k$. Then
+$\mathbb P\{\tau=\infty,\ w(X_k)\not\to+\infty\}=0$.
+In particular, almost-sure invariance implies almost-sure divergence.
+\end{proposition}
+
+\begin{proof}
+The martingale $M_n=-\sigma\sum_{k<n}\eta_k\zeta_{k+1}$ satisfies
+$\mathbb E M_n^2\le v\sum_k\eta_k^2$ by orthogonality of its increments.
+The $L^2$ martingale convergence theorem gives a finite almost-sure limit.
+On $\{\tau=\infty\}$,
+$w(X_n)=w(X_0)+\sum_{k<n}\eta_k a(X_k)+M_n$.
+If the nondecreasing sum were bounded, $w(X_n)$ would converge to a
+finite limit, bounding $a(X_n)$ away from zero by
+\eqref{eq:coordinate-outward-drift} and contradicting $\sum_k\eta_k=\infty$.
+\end{proof}
+
+\subsection{Testing outward drift during training}
+
+For unbiased SGD, the outward drift $a(X)$ is the mean
+increment in $w$ divided by the step size. Here $k$ counts diagnostic
+checks. Their times, coordinates and signs may depend on past observations.
+
+\begin{proposition}[Simultaneous lower bounds for outward drift]
+\label{prop:outward-confidence}
+On an open chart $U$ let $\ell_i\in C^1(U)$ and
+$L=N^{-1}\sum_{i=1}^N\ell_i$. At check $k\ge1$, let the state $X_k\in U$,
+coordinate $j_k$, sign $\sigma_k\in\{-1,1\}$, sample size $m_k\ge1$
+and finite bound $B_k\ge0$ be measurable with respect to the information
+$\mathcal H_k$ available before sampling. Suppose
+$|D_{ki}|\le B_k$ for every $i$, where
+$D_{ki}=-\sigma_k\partial_{j_k}\ell_i(X_k)$. Conditional on $\mathcal H_k$,
+let $\widehat d_k$ be the mean of $D_{ki}$ over $m_k$ independent
+uniform draws of $i$ with replacement from $\{1,\ldots,N\}$.
+For deterministic $\alpha_k>0$ with $\sum_k\alpha_k\le\delta<1$, the bounds
+\begin{equation}
+ d_k:=-\sigma_k\partial_{j_k}L(X_k)
+ \ \ge\ \underline d_k:=
+ \widehat d_k-B_k\sqrt{2\log(1/\alpha_k)/m_k}
+ \label{eq:outward-confidence-bound}
+\end{equation}
+hold simultaneously at all performed checks with probability at least
+$1-\delta$, provided the decision to perform check $k$ is $\mathcal H_k$-measurable.
+\end{proposition}
+
+\begin{proof}
+Conditionally on $\mathcal H_k$, each draw has mean $d_k$ and lies in
+$[-B_k,B_k]$. For $B_k>0$, Hoeffding's inequality
+\citep[Theorem~2]{hoeffding1963} bounds the conditional probability
+of a violation by $\alpha_k$. For $B_k=0$ the bound is exact.
+Taking expectations over the decision event bounds the probability that check $k$
+is performed and fails by $\alpha_k$. The union bound over $k$ gives
+the claim.
+\end{proof}
+
+For $R$ runs we may use $\alpha_k=\delta/[Rk(k+1)]$ at the $k$th
+check of each run, since $\sum_{k\ge1}1/[k(k+1)]=1$.
+The sample maximum alone cannot justify $B_k$. With probability at least
+$1-\delta$, no check declares positive drift when $d_k\le0$.
+Proving divergence also requires control along future updates.
+
+\subsection{A warning on the Grassmannian}
+\label{sec:grassmann-chart}
+
+For $1\le r<d$ a single vertex with no arrows gives the Grassmannian
+$\Gr(r,d)$ of $r$-dimensional subspaces of $\R^d$. With normalized
+framing $Q^\top$, the columns of $Q\in\R^{d\times r}$ span the subspace
+and $Q^\top Q=I$.
+We choose $r$ pivot rows $J$ with $Q_J$ invertible and denote the
+remaining row indices by $K$. The graph coordinate $X=Q_KQ_J^{-1}$ satisfies
+$\|X\|_2^2=\rho^{-2}-1$ for $\rho=\sigma_{\min}(Q_J)$, the smallest
+singular value, since $X^\top X=Q_J^{-\top}Q_J^{-1}-I$.
+Thus the operator norm $\|X\|_2$ diverges precisely as $\rho\to0$,
+when the pivot block approaches loss of rank.
+
+With the pivot rows first, we define $Y=\binom{I}{X}$,
+$A_X=I+XX^\top$, $B_X=I+X^\top X$. Differentiating the projector
+$P_X=YB_X^{-1}Y^\top$ gives
+$DP_X[U]=(I-P_X)\binom{0}{U}B_X^{-1}Y^\top$ plus its transpose.
+Since the lower diagonal block of $I-P_X$ is $A_X^{-1}$, the
+Grassmann metric on matrices $U,V$ of the same size as $X$ is
+\begin{equation}
+ g_X(U,V)=\tfrac12\tr(DP_X[U]^\top DP_X[V])
+ =\tr(B_X^{-1}U^\top A_X^{-1}V).
+ \label{eq:grassmann-monitor-metric}
+\end{equation}
+The matrix $E_{ij}$ with a single 1 at $(i,j)$ and zeros elsewhere has length
+$s_{ij}=\sqrt{(A_X^{-1})_{ii}(B_X^{-1})_{jj}}$.
+At check $k$ we test an entry $X_{ij}$ of largest magnitude in $X=X_k$.
+We resolve ties before sampling and take $\sigma$ to be the sign of
+$X_{ij}$, with $\sigma=1$ at zero.
+Since $d_k/s_{ij}$ is the derivative of $L$ along the unit vector
+$-\sigma E_{ij}/s_{ij}$,
+Cauchy--Schwarz gives
+$\|\grad_g L\|_g\ge\max(0,\underline d_k)/s_{ij}$ on the simultaneous
+coverage event. For thresholds $\rho_{\min},g_{\min}>0$, we issue
+a warning when
+\begin{equation}
+ \rho\le\rho_{\min},\qquad \underline d_k>0,\qquad
+ \underline d_k/s_{ij}\ge g_{\min}.
+ \label{eq:chart-warning}
+\end{equation}
+This identifies outward drift near the chart boundary while the
+model still has a substantial gradient. Changing pivots or lifting to
+an orthonormal frame preserves the current projector.
+
+\section{Synthetic-data experiments}
+\label{sec:synthetic-experiments}
+
+\subsection{Certified divergence on \texorpdfstring{$\Gr(2,4)$}{Gr(2,4)}}
+\label{sec:grassmann-warning-experiment}
+
+With $J=\{1,2\}$, we train all four entries of $X\in\R^{2\times2}$ with sample loss
+$\ell_x=\|x-P_Xx\|^2$ on eight equally likely observations
+\[
+ x\in\{\pm(2e_1+2e_3),\ \pm4e_2,\ \pm2e_3,\ \pm e_4\},
+\]
+where $e_i$ are the standard basis vectors of $\R^4$.
+For $X=\diag(z,0)$, the projector derivative gives
+$\nabla_X\ell_x=-2[(I-P_X)x]_K (B_X^{-1}Y^\top x)^\top$.
+This vanishes for $x$ along $e_2$ or $e_4$ and has at most its
+$(1,1)$ entry nonzero otherwise. Thus every minibatch update preserves
+the line $X=\diag(z,0)$ and the dynamics reduce to one scalar.
+At $w=-z\ge1$, the values of
+$\partial_{11}\ell_x$ in the displayed order are
+\[
+ \frac{8(w^2-1)}{(1+w^2)^2},\quad 0,\quad
+ \frac{8w}{(1+w^2)^2},\quad 0.
+\]
+Each lies in $[0,2]$. Every minibatch step therefore preserves the
+ray $z\le-1$ and the mean outward drift for $\sigma=-1$ is
+$2(w^2+w-1)/(1+w^2)^2\ge1/(1+w^2)$.
+Proposition~\ref{prop:coordinate-sgd-divergence} proves $z_k\to-\infty$
+almost surely under the sampling and steps below. The same divergence
+holds for gradient flow by \eqref{eq:coordinate-outward-drift}.
+
+The mean loss $L(z)=(z^2-2z+2)/(1+z^2)+1/4$ tends to $5/4$. The limiting plane
+$\operatorname{span}(e_2,e_3)$ admits further descent, since replacing
+$e_3$ by $e_3+u e_1$ gives derivative $-2$ at $u=0$.
+The covariance on $\operatorname{span}(e_1,e_3)$ has rows $(1,1)$ and
+$(1,2)$, and $e_2,e_4$ have variances $4,1/4$. Hence the optimal plane
+has finite $z=(1+\sqrt5)/2$ and minimum loss $(3-\sqrt5)/2+1/4$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{paper_figures/grassmann_warning.pdf}
+\caption{For the 16 runs from $z=-1$, the curves show medians and the
+shading spans the 25th to 75th percentiles. In the left panel the two
+continuations coincide until the warning. The dashed line marks the
+limiting loss in the fixed chart and the dotted line marks the global
+minimum. In the right panel the markers locate the warnings.}
+\label{fig:grassmann-warning}
+\end{figure}
+
+\paragraph{Paired continuations.}
+We ran 16 pairs of trajectories from each of $z=-1$ and $z=1$.
+Within each pair, the two trajectories used the same eight independent
+uniform draws with replacement at each of 20,000 updates and the same
+step size $\eta_k=0.1(1+k/1000)^{-3/4}$.
+One run stayed in the initial chart. At the first warning the paired
+run switched to the orthonormal factor $Q$ in $Y=QR$, with $R$ upper
+triangular. This changed the projector by less than $4.2\times10^{-16}$
+in Frobenius norm. Subsequent steps took the orthonormal factor of
+$Q+2\eta_k(I-QQ^\top)\widehat C Q$, with $\widehat C$ the minibatch
+second moment about zero.
+
+Until the first warning we screened $\rho$ every ten updates.
+When $\rho\le0.5$ we drew 512 fresh observations and used the bound
+$B=8\max\{|z^2-1|,|z|\}/(1+z^2)^2$ for either sign of $z$.
+With $g_{\min}=0.1$ and $\alpha_k=0.01/[32k(k+1)]$ at the $k$th such check in each run,
+Proposition~\ref{prop:outward-confidence} gives at least $99\%$
+simultaneous coverage across all 32 runs. All 16 runs from $z=-1$
+triggered a warning at the first eligible check, at update 20.
+At these checks $\underline d_k$ ranged from $0.171$ to $0.274$ and
+$\underline d_k/s_{11}$ from $0.945$ to $1.274$. The median final loss
+fell from $1.394252$ to $0.632867$ with the change of training rule
+(Figure~\ref{fig:grassmann-warning}).
+
+All 16 controls from $z=1$ also reached $\rho\le0.5$, yet none of their
+461 checks triggered a warning. Indeed, for $z\ge1$ every sample derivative
+is at most $8(z^2-1)/(1+z^2)^2\le4(z-1)$, so steps of size at most $.1$
+preserve $z\ge1$. At an eligible check $z\ge\sqrt3$ and the outward drift
+$-L'(z)=-2(z^2-z-1)/(1+z^2)^2$ is negative.
+Both methods gave a median loss of $0.632054$. All 477 recorded lower
+bounds lay below their exact means.
+
+\subsection{Projection controls}
+\label{sec:synthetic-projection}
+
+\paragraph{Stochastic training on a line.}
+\label{sec:stochastic-test}
+For the four observations in Corollary~\ref{cor:stochastic-divergence}
+we ran 32 trials from $z_0=-0.8$. All three methods shared independent
+uniform draws with replacement, one per step, and used
+$\eta_k=0.05(1+k/100)^{-3/4}$. At update 30,000 the median loss was
+$1.520704$ in the fixed chart and $0.033567$ on unit vectors, against
+an optimum of $0.033483$ to six decimal places. Implementing the same
+unit-vector update with the larger absolute component as pivot gave projectors agreeing
+entrywise within $1.12\times10^{-15}$ across all updates and runs.
+
+\paragraph{Noisy two-plane reconstruction.}
+For 32 independent trials we drew 1,000 training and 1,000 test
+vectors each from the centered Gaussian with covariance
+$\diag(.01,.01,1.01,.51)$. The population optimum
+$\operatorname{span}(e_3,e_4)$ lies outside the initial chart, whereas
+sampling generally moves the empirical optimum off the boundary.
+All methods began with $J=\{1,2\}$ and $X_0=\left(\begin{smallmatrix}.55&.19\\-.19&.55\end{smallmatrix}\right)^{-1}$
+and ran for 300 full-batch iterations. We added a multiple of
+$-\nabla_X L$ for Euclidean descent or $-A_X\nabla_X L\,B_X$ for Grassmann
+descent. Armijo backtracking halved the step from $.75$ until the loss
+decreased by at least $10^{-4}$ times the predicted linear decrease,
+allowing $10^{-14}$ slack and skipping steps of size at most $2^{-35}$.
+After each accepted step the switching methods changed pivots to the
+row pair of $Y$ with largest absolute determinant if it exceeded two.
+
+With chart switching, both Euclidean and Grassmann descent attained
+an absolute training-loss gap below $10^{-6}$ in all 32 trials. Fixed-chart
+Euclidean descent missed that tolerance in all 32 trials. The optimum uses the
+two leading eigenvectors of the empirical second moment about zero.
+Median test squared reconstruction error per vector was $.02030$
+for both switching methods and $.06184$ for the fixed chart.
+These comparisons concern equal iteration budgets.

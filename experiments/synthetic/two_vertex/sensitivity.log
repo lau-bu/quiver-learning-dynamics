@@ -1,0 +1,6 @@
+common cap boundary [('fixed', 0.0597113, 0), ('atlas', 0.0009771, 12), ('metric-atlas', 0.0009771, 12), ('sphere', 0.0009771, 12)]
+common cap random [('fixed', 0.0071189, 6), ('atlas', 0.0009159, 12), ('metric-atlas', 0.0009158, 12), ('sphere', 0.0009158, 12)]
+random starts best-fixed median 0.008039765340361904 success 11 switched 0 quartiles [0.00122208 0.09630904]
+random starts atlas median 0.0010543811379304696 success 24 switched 18 quartiles [0.00070109 0.00130596]
+random starts metric-atlas median 0.0010544044303196854 success 24 switched 21 quartiles [0.00070111 0.00130754]
+random starts sphere median 0.0010544282852302247 success 24 switched 0 quartiles [0.0007011  0.00130751]

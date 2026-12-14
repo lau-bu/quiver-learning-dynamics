@@ -1,0 +1,18 @@
+{
+  "objective": "Extend the existing paired full-feature runs to distinguish continued fixed-chart coordinate growth from convergence on framed quiver moduli",
+  "source_protocol": "additional_training_protocol.json",
+  "source_runs": "additional_learning_runs/{dataset}.json, evaluation.tuned.runs",
+  "datasets": ["wine", "breast_cancer", "diabetes", "air_quality"],
+  "methods": ["fixed", "atlas_flat", "atlas_intrinsic", "sphere"],
+  "evaluation_seeds": [1724,1725,1726,1727,1728,1729,1730,1731,1732,1733,1734,1735,1736,1737,1738,1739],
+  "step_caps": "Retain the previously validation-selected cap for each dataset/method; no retuning",
+  "data_and_model": "Unchanged saved splits, train-only normalization, feature blocks, reconstruction predictor, and loss",
+  "first_horizon": 20000,
+  "wine_second_horizon": 100000,
+  "trial_loss_budget": "20 times the cumulative accepted-update horizon, for every method",
+  "stopping_rule": "Same quiver-metric gradient norm <= 1e-6; retain already-stationary runs",
+  "extension_rule": "Extend every Wine run to 100000 updates unless it has already met the same stationarity tolerance. Other datasets receive 20000 updates. If Wine remains unresolved, report that outcome and use explicitly identified supplementary diagnostics.",
+  "resume": "Resume the exact saved frames, pivots, and counters. Preserve accepted iterates and continue interrupted line searches when recorded state permits.",
+  "diagnostics": ["coordinate Euclidean norm", "maximum coordinate magnitude", "initial-pivot magnitudes", "intrinsic gradient norm", "coordinate gradient norm", "training MSE", "validation MSE", "test MSE", "normalized frame trajectories", "model projector changes", "switch count", "accepted step sizes"],
+  "interpretation": "Finite trajectories establish growth and numerical stationarity, not an asymptotic divergence or point-convergence theorem for the full nonlinear model. Reconstruction MSE is not classification accuracy."
+}

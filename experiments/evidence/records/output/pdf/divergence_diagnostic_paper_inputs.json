@@ -1,0 +1,42 @@
+{
+  "verified_manifest_entries": 8,
+  "archived_sources": 2,
+  "study_manifest_sha256": "aed92c91b015b600aa3c0c30d70f56a0b3e3d94d6a5546c0bbf6b4668eec94ca",
+  "figure_sha256": "4a17d321f53fc6f0b6da67931d8b79abd4f7e32249c3aa74a8c79e2a1aaca7ff",
+  "source_figure": "language\\divergence_monitor\\warning_and_remedy.pdf",
+  "paper_figure": "paper_figures\\grassmann_warning.pdf",
+  "groups": {
+    "certified_divergent_starts": {
+      "streams": 16,
+      "alarms": 16,
+      "alarm_step_range": [
+        20,
+        20
+      ],
+      "alarm_coordinate_range": [
+        1.8199532974324457,
+        2.1367124855596096
+      ],
+      "fixed_final_loss_median": 1.3942518129695478,
+      "remedy_final_loss_median": 0.6328668115698131,
+      "fixed_final_coordinate_range": [
+        14.207011968452628,
+        14.314534662947965
+      ]
+    },
+    "finite_optimum_comparison_starts": {
+      "streams": 16,
+      "alarms": 0,
+      "alarm_step_range": null,
+      "alarm_coordinate_range": null,
+      "fixed_final_loss_median": 0.6320537596957161,
+      "remedy_final_loss_median": 0.6320537596957161,
+      "fixed_final_coordinate_range": [
+        1.5575108113290177,
+        1.6702747728293819
+      ]
+    }
+  },
+  "diagnostic_checks": 477,
+  "training_rerun": false
+}

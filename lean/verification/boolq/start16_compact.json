@@ -1,0 +1,90 @@
+{
+  "rows": 7544,
+  "starts": {
+    "0": {
+      "chart": [
+        0.09539490001672651,
+        0.6809306887186897,
+        0.7159686192357536
+      ],
+      "s": [
+        0.6840219701199983,
+        0.684021970119999
+      ],
+      "lower_margins": [
+        0.005394900016726475,
+        0.6840219701199983,
+        0.0009686192357533096,
+        0.0033675349684441076
+      ]
+    },
+    "20000": {
+      "chart": [
+        4.443859134856037,
+        1.9207995875212953,
+        9.221592465660075
+      ],
+      "s": [
+        8.7492123941406,
+        8.74921239414061
+      ],
+      "lower_margins": [
+        4.3538591348560365,
+        8.7492123941406,
+        8.506592465660074,
+        11.981144928344229
+      ]
+    }
+  },
+  "bounds": {
+    "min_twice_barrier_speed_lower": 0.003253365,
+    "twice_w_speed_lower_until_one": 0.016406975
+  },
+  "arc": [
+    {
+      "chart": "(t,1)",
+      "domain": [
+        0.09,
+        1
+      ],
+      "accepted_subintervals": 39,
+      "finest_divisions": 128,
+      "lower_m": 0.5503284116290357,
+      "left_endpoint_m": [
+        0.5560354772245087,
+        0.5560354772394165
+      ],
+      "left_endpoint_half_angular_derivative": [
+        0.08155293641171446,
+        0.08155293642671518
+      ]
+    },
+    {
+      "chart": "(1,t)",
+      "domain": [
+        -1.0,
+        1
+      ],
+      "accepted_subintervals": 32,
+      "finest_divisions": 32,
+      "lower_m": 0.7848419502259881,
+      "left_endpoint_m": [
+        0.8495390131474294,
+        0.849539013170208
+      ],
+      "left_endpoint_half_angular_derivative": [
+        -0.2751470196268889,
+        -0.2751470195839285
+      ]
+    }
+  ],
+  "sha256": {
+    "language/feature_reconstruction/lowdim_features.npz": "652793e75a487918b1d7059bc94bc12ec20806b13de956740f2f0cde9b8248b1",
+    "language/feature_reconstruction/n4/main/seed87616/fixed/checkpoint.json": "a1d020b04f6199a093d3c837b62dbc219b7e08fc63ff4623d37d9791a356762e",
+    "language/feature_reconstruction/start16_certificate/corridor.json": "e5e7e74aa2f997a05c10db264cf85359651456d2c2dba627e0b9b8e88b8680b9",
+    "language/feature_reconstruction/start16_certificate/replay.json": "5ffc7592c14b61aa754764b01b025e3bf8774367489dfcdd4377f17b13fc606f",
+    "language/start16_compact.py": "881f5ac4da76692ab3776e0c42c229fb3989ed0063849398ac80a62be044149f",
+    "language/start16_certificate.py": "3714736975c5e22321e25a1b05990c5d3d725087cbd2e1a636078c07a778b210",
+    "language/verified_intervals.py": "4e2adf63e37224e932a1c0112f0bdf719a58d8ec2db06cccc681bd6547c8e279"
+  }
+}

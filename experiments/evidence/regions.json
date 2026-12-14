@@ -1,0 +1,6834 @@
+{
+ "features": {
+  "wine": [
+   {
+    "features": [
+     "ash",
+     "alcohol"
+    ],
+    "a": 0.07205574937700249,
+    "b": 0.07111034175863294,
+    "c": 0.6552173727305087,
+    "selected": false
+   },
+   {
+    "features": [
+     "total_phenols",
+     "alcohol"
+    ],
+    "a": 0.3879411534353863,
+    "b": 0.15458654325382715,
+    "c": 0.6552173727305087,
+    "selected": false
+   },
+   {
+    "features": [
+     "alcohol",
+     "flavanoids"
+    ],
+    "a": 0.6552173727305087,
+    "b": 0.2470917764328942,
+    "c": 0.9510519401922393,
+    "selected": false
+   },
+   {
+    "features": [
+     "alcohol",
+     "color_intensity"
+    ],
+    "a": 0.6552173727305087,
+    "b": 0.9987978640085435,
+    "c": 4.867503417586328,
+    "selected": false
+   },
+   {
+    "features": [
+     "alcohol",
+     "proline"
+    ],
+    "a": 0.6552173727305087,
+    "b": 168.71882698469216,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "malic_acid",
+     "alcalinity_of_ash"
+    ],
+    "a": 1.288689996440014,
+    "b": 1.3482210751156998,
+    "c": 11.164254182983264,
+    "selected": false
+   },
+   {
+    "features": [
+     "ash",
+     "alcalinity_of_ash"
+    ],
+    "a": 0.07205574937700249,
+    "b": 0.35623673905304376,
+    "c": 11.164254182983264,
+    "selected": false
+   },
+   {
+    "features": [
+     "magnesium",
+     "proline"
+    ],
+    "a": 241.7696689213242,
+    "b": 1647.3492346030614,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "total_phenols",
+     "flavanoids"
+    ],
+    "a": 0.3879411534353863,
+    "b": 0.5326665539337845,
+    "c": 0.9510519401922393,
+    "selected": true
+   },
+   {
+    "features": [
+     "proanthocyanins",
+     "total_phenols"
+    ],
+    "a": 0.36557014061943766,
+    "b": 0.21841979352082583,
+    "c": 0.3879411534353863,
+    "selected": false
+   },
+   {
+    "features": [
+     "hue",
+     "total_phenols"
+    ],
+    "a": 0.04947112851548594,
+    "b": 0.07238682805268781,
+    "c": 0.3879411534353863,
+    "selected": false
+   },
+   {
+    "features": [
+     "total_phenols",
+     "od280/od315_of_diluted_wines"
+    ],
+    "a": 0.3879411534353863,
+    "b": 0.3016072623709505,
+    "c": 0.45772769668921315,
+    "selected": false
+   },
+   {
+    "features": [
+     "total_phenols",
+     "proline"
+    ],
+    "a": 0.3879411534353863,
+    "b": 101.32991456034178,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "proanthocyanins",
+     "flavanoids"
+    ],
+    "a": 0.36557014061943766,
+    "b": 0.3923890352438588,
+    "c": 0.9510519401922393,
+    "selected": false
+   },
+   {
+    "features": [
+     "hue",
+     "flavanoids"
+    ],
+    "a": 0.04947112851548594,
+    "b": 0.13831815592737629,
+    "c": 0.9510519401922393,
+    "selected": false
+   },
+   {
+    "features": [
+     "od280/od315_of_diluted_wines",
+     "flavanoids"
+    ],
+    "a": 0.45772769668921315,
+    "b": 0.5025745639017444,
+    "c": 0.9510519401922393,
+    "selected": false
+   },
+   {
+    "features": [
+     "flavanoids",
+     "proline"
+    ],
+    "a": 0.9510519401922393,
+    "b": 173.9951050195799,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "hue",
+     "proanthocyanins"
+    ],
+    "a": 0.04947112851548594,
+    "b": 0.05477953008187966,
+    "c": 0.36557014061943766,
+    "selected": false
+   },
+   {
+    "features": [
+     "proanthocyanins",
+     "od280/od315_of_diluted_wines"
+    ],
+    "a": 0.36557014061943766,
+    "b": 0.20950621217515128,
+    "c": 0.45772769668921315,
+    "selected": false
+   },
+   {
+    "features": [
+     "proanthocyanins",
+     "proline"
+    ],
+    "a": 0.36557014061943766,
+    "b": 66.95577874688503,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "color_intensity",
+     "proline"
+    ],
+    "a": 4.867503417586328,
+    "b": 238.80038625845492,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "hue",
+     "od280/od315_of_diluted_wines"
+    ],
+    "a": 0.04947112851548594,
+    "b": 0.0933743681025276,
+    "c": 0.45772769668921315,
+    "selected": false
+   },
+   {
+    "features": [
+     "hue",
+     "proline"
+    ],
+    "a": 0.04947112851548594,
+    "b": 22.58193307226772,
+    "c": 107212.64836240654,
+    "selected": false
+   },
+   {
+    "features": [
+     "od280/od315_of_diluted_wines",
+     "proline"
+    ],
+    "a": 0.45772769668921315,
+    "b": 75.18698825204694,
+    "c": 107212.64836240654,
+    "selected": false
+   }
+  ],
+  "breast_cancer": [
+   {
+    "features": [
+     "mean radius",
+     "mean texture"
+    ],
+    "a": 11.862469104600063,
+    "b": 4.645289619972306,
+    "c": 18.739922833480957,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean radius",
+     "mean perimeter"
+    ],
+    "a": 11.862469104600063,
+    "b": 81.70635405930463,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean radius",
+     "mean area"
+    ],
+    "a": 11.862469104600063,
+    "b": 1139.366304160611,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "mean radius"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.10186405290417182,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "mean radius"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.1843432291786241,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "mean radius"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.1095749412744903,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "mean radius"
+    ],
+    "a": 0.06551012031750673,
+    "b": 0.5981012079376682,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "mean radius"
+    ],
+    "a": 3.506294365742297,
+    "b": 4.292998768192568,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean radius",
+     "area error"
+    ],
+    "a": 11.862469104600063,
+    "b": 98.58209586562724,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean radius"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.008610772090547895,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean radius",
+     "worst radius"
+    ],
+    "a": 11.862469104600063,
+    "b": 15.919340466920652,
+    "c": 22.469313810097955,
+    "selected": true
+   },
+   {
+    "features": [
+     "mean radius",
+     "worst perimeter"
+    ],
+    "a": 11.862469104600063,
+    "b": 110.48725946053102,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean radius",
+     "worst area"
+    ],
+    "a": 11.862469104600063,
+    "b": 1773.328456807218,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "mean radius"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.2559773082733208,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "mean radius"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.3970704965950418,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "mean radius"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.17152323494851257,
+    "c": 11.862469104600063,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "mean perimeter"
+    ],
+    "a": 18.739922833480957,
+    "b": 32.885178846931154,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "mean area"
+    ],
+    "a": 18.739922833480957,
+    "b": 446.4519851652463,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "texture error",
+     "mean texture"
+    ],
+    "a": 0.30353109119168187,
+    "b": 0.9886938573713674,
+    "c": 18.739922833480957,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "worst radius"
+    ],
+    "a": 18.739922833480957,
+    "b": 6.829006293805521,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "worst texture"
+    ],
+    "a": 18.739922833480957,
+    "b": 24.577809114988693,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "worst perimeter"
+    ],
+    "a": 18.739922833480957,
+    "b": 49.23593656487302,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean texture",
+     "worst area"
+    ],
+    "a": 18.739922833480957,
+    "b": 745.567709574221,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "mean texture"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.30126809712876557,
+    "c": 18.739922833480957,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean perimeter",
+     "mean area"
+    ],
+    "a": 565.7080449308143,
+    "b": 7853.6454092070035,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "mean perimeter"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.7775402873805689,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "mean perimeter"
+    ],
+    "a": 0.006799529377831156,
+    "b": 1.3602588765174102,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "mean perimeter"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.7865585696731194,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "mean perimeter"
+    ],
+    "a": 0.06551012031750673,
+    "b": 4.234402667357519,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "mean perimeter"
+    ],
+    "a": 3.506294365742297,
+    "b": 30.7755468326038,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean perimeter",
+     "area error"
+    ],
+    "a": 565.7080449308143,
+    "b": 692.7511903999792,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "mean perimeter"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.15184617478986237,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean perimeter"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.06448352024621394,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "mean perimeter"
+    ],
+    "a": 22.469313810097955,
+    "b": 109.962311803734,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean perimeter",
+     "worst perimeter"
+    ],
+    "a": 565.7080449308143,
+    "b": 768.2788960371859,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean perimeter",
+     "worst area"
+    ],
+    "a": 565.7080449308143,
+    "b": 12250.661093618051,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "mean perimeter"
+    ],
+    "a": 0.02922732068559955,
+    "b": 1.9532245196394942,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "mean perimeter"
+    ],
+    "a": 0.04762670119825431,
+    "b": 2.9514160983097835,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "mean perimeter"
+    ],
+    "a": 0.004452484997808792,
+    "b": 1.231393290898771,
+    "c": 565.7080449308143,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "mean area"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 9.756870478289658,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "mean area"
+    ],
+    "a": 0.006799529377831156,
+    "b": 18.013666973589924,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "mean area"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 10.659863613405463,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "mean area"
+    ],
+    "a": 0.06551012031750673,
+    "b": 60.493002389298326,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "mean area"
+    ],
+    "a": 3.506294365742297,
+    "b": 433.2266518334037,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "area error",
+     "mean area"
+    ],
+    "a": 1301.986195498148,
+    "b": 9930.80568392171,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean area"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.8236365507847364,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "mean area"
+    ],
+    "a": 22.469313810097955,
+    "b": 1542.147183317997,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst perimeter",
+     "mean area"
+    ],
+    "a": 1100.813539199011,
+    "b": 10710.366677402162,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean area",
+     "worst area"
+    ],
+    "a": 111369.66234655709,
+    "b": 174939.3158771423,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "mean area"
+    ],
+    "a": 0.02922732068559955,
+    "b": 23.966558552910637,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "mean area"
+    ],
+    "a": 0.04762670119825431,
+    "b": 37.73856776049055,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "mean area"
+    ],
+    "a": 0.004452484997808792,
+    "b": 16.382227550003005,
+    "c": 111369.66234655709,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "mean compactness"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.0005111514987986,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "mean concavity"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.000622423803280837,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "mean concave points"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.0003114040826423922,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "mean symmetry"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.0002313930433002812,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "mean smoothness"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 5.6336719593054744e-05,
+    "c": 0.00019258683279641558,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "radius error"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.001137279768534842,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "perimeter error"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.008210383367446093,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "area error"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.15061338583870104,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "smoothness error",
+     "mean smoothness"
+    ],
+    "a": 8.701867458105796e-06,
+    "b": 1.3425743337604583e-05,
+    "c": 0.00019258683279641558,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "compactness error"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 9.318291515071248e-05,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean smoothness"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 3.3167118120673185e-05,
+    "c": 0.00019258683279641558,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst smoothness"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.00024816587205992374,
+    "c": 0.0005093959823737324,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst compactness"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.001156582509331705,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst concavity"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.0013526404123407095,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst concave points"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.00048122685178455615,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst symmetry"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.00040876712822387155,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean smoothness",
+     "worst fractal dimension"
+    ],
+    "a": 0.00019258683279641558,
+    "b": 0.00012565501807947996,
+    "c": 0.0003584333532649359,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "mean concavity"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.004200587918475925,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "mean compactness"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.0018741110580181625,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "mean compactness"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0010401448806167826,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "mean compactness"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.0002336004809478762,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "radius error"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.008222376737867748,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "perimeter error"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.06647332679282943,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "area error"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 1.187342852359285,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "mean compactness"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.000834501165967269,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "mean compactness"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.001067991375181061,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean compactness"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0002338205579755936,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "mean compactness"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 0.0001715425403310945,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "mean compactness"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 8.245121474817904e-05,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst radius"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.1485053247545171,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst perimeter"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 1.149905612014001,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst area"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 16.258275933308106,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "mean compactness"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.0006809909740516512,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst compactness"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.008336512404540718,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst concavity"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.01018740820782991,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst concave points"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.003119303256856494,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean compactness",
+     "worst symmetry"
+    ],
+    "a": 0.0031616683721502224,
+    "b": 0.002153972632012108,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "mean compactness"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.0007346929183047958,
+    "c": 0.0031616683721502224,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "mean concavity"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.0029552412756304568,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "mean concavity"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0013468713575519647,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "mean concavity"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.00024847479189447983,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "radius error"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.013690996738775461,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "perimeter error"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.10431259986848342,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "area error"
+    ],
+    "a": 0.006799529377831156,
+    "b": 2.0207510985502726,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "mean concavity"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.0011592043858412397,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "mean concavity"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.0018955811246028442,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean concavity"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0003637053112182299,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "mean concavity"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 0.00012297357483609644,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst radius"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.26199078462894615,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst texture"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.1547940543789355,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst perimeter"
+    ],
+    "a": 0.006799529377831156,
+    "b": 1.9564197749311663,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst area"
+    ],
+    "a": 0.006799529377831156,
+    "b": 29.354525259972114,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "mean concavity"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.000814613475889922,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst compactness"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.010946130744912531,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concavity",
+     "worst concavity"
+    ],
+    "a": 0.006799529377831156,
+    "b": 0.015919268625779904,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "mean concavity"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.004713873470981545,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst symmetry",
+     "mean concavity"
+    ],
+    "a": 0.004357346565819008,
+    "b": 0.0026471788866411533,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "mean concavity"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.000894501610596778,
+    "c": 0.006799529377831156,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "mean concave points"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0005800948401363935,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "radius error"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.007320525138486945,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "perimeter error"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.05441722473446392,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "area error"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 1.1100428286085258,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "mean concave points"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.00042170546769799885,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "mean concave points"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.0005843574003423381,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean concave points"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.00015579930601503263,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "mean concave points"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 3.4798851831070424e-05,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst radius"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.15356072900625223,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst perimeter"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 1.1099085733947935,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst area"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 17.193038635667918,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "mean concave points"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.0003858144559205715,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst compactness"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.004604632554236719,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst concavity"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.006436249420857904,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst concave points"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.002379048229650047,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean concave points",
+     "worst symmetry"
+    ],
+    "a": 0.0015301654419394737,
+    "b": 0.0011767352662438398,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "mean concave points"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.00030322413562241444,
+    "c": 0.0015301654419394737,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "mean symmetry"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.00010817246925981024,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "radius error"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0027624498311848034,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "perimeter error"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.02135018490570256,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "area error"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.3414255279847958,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "mean symmetry"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.0002589187872808112,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "concavity error"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.00036070339199267295,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean symmetry"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 7.771483054669295e-05,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "mean symmetry"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 0.00013609937807896387,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "mean symmetry"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 2.9411754131629434e-05,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "mean symmetry"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.0002734536347898624,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "worst compactness"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0024637065283666273,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "worst concavity"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0029185348793121825,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "worst concave points"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0008983275308141485,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean symmetry",
+     "worst symmetry"
+    ],
+    "a": 0.0008381462909675697,
+    "b": 0.0013652933566962793,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "mean symmetry"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.00024737844721837624,
+    "c": 0.0008381462909675697,
+    "selected": false
+   },
+   {
+    "features": [
+     "smoothness error",
+     "mean fractal dimension"
+    ],
+    "a": 8.701867458105796e-06,
+    "b": 7.147632029738311e-06,
+    "c": 4.8886544051048745e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "compactness error"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 7.654261039008955e-05,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "concavity error"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.00011198790199871005,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "mean fractal dimension"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 1.785658437921931e-05,
+    "c": 4.8886544051048745e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "symmetry error"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 2.5710805108487216e-05,
+    "c": 7.949618737876353e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "mean fractal dimension"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 1.2933250267773757e-05,
+    "c": 4.8886544051048745e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "worst smoothness"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 7.762761641368758e-05,
+    "c": 0.0005093959823737324,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "worst compactness"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.0005872235351725559,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "worst concavity"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.0006254851946440952,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "worst symmetry"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 0.00018503276824244707,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "mean fractal dimension",
+     "worst fractal dimension"
+    ],
+    "a": 4.8886544051048745e-05,
+    "b": 9.980126322615054e-05,
+    "c": 0.0003584333532649359,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "perimeter error"
+    ],
+    "a": 0.06551012031750673,
+    "b": 0.4604767053376734,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "area error"
+    ],
+    "a": 0.06551012031750673,
+    "b": 8.900006521018053,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "radius error"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.0022075591190650248,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "radius error"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.0031824098191763927,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "radius error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0009675759829181032,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "worst radius"
+    ],
+    "a": 0.06551012031750673,
+    "b": 0.88570892231319,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "worst perimeter"
+    ],
+    "a": 0.06551012031750673,
+    "b": 6.273541902761413,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "radius error",
+     "worst area"
+    ],
+    "a": 0.06551012031750673,
+    "b": 103.28066698196608,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "radius error"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.01513433323650468,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "radius error"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.0230683125446814,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "radius error"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.009909885611078334,
+    "c": 0.06551012031750673,
+    "selected": false
+   },
+   {
+    "features": [
+     "smoothness error",
+     "texture error"
+    ],
+    "a": 8.701867458105796e-06,
+    "b": 0.0006739621719808054,
+    "c": 0.30353109119168187,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "texture error"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 0.001988601592748602,
+    "c": 0.30353109119168187,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "texture error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 0.0005156959269634762,
+    "c": 0.30353109119168187,
+    "selected": false
+   },
+   {
+    "features": [
+     "texture error",
+     "worst texture"
+    ],
+    "a": 0.30353109119168187,
+    "b": 1.4779589861370293,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "area error"
+    ],
+    "a": 3.506294365742297,
+    "b": 63.15873528287511,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "perimeter error"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.018761294955146574,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "perimeter error"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.024942560851902898,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "perimeter error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.007670075244630677,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "perimeter error"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 0.005207209242978645,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "perimeter error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 0.001666835533158127,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "worst radius"
+    ],
+    "a": 3.506294365742297,
+    "b": 6.29937728823282,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "worst perimeter"
+    ],
+    "a": 3.506294365742297,
+    "b": 46.18243365638409,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "perimeter error",
+     "worst area"
+    ],
+    "a": 3.506294365742297,
+    "b": 732.4989652818603,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "perimeter error"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.13227505987244687,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "perimeter error"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.18743209110573175,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "perimeter error"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.07618967947450228,
+    "c": 3.506294365742297,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "area error"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.29213716345361657,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "area error"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.39491816091533594,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "area error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.12270558627486873,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "area error"
+    ],
+    "a": 22.469313810097955,
+    "b": 142.74765912793154,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst perimeter",
+     "area error"
+    ],
+    "a": 1100.813539199011,
+    "b": 1008.4176150520727,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "area error",
+     "worst area"
+    ],
+    "a": 1301.986195498148,
+    "b": 16715.837043608153,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "area error"
+    ],
+    "a": 0.02922732068559955,
+    "b": 2.395254694296232,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "area error"
+    ],
+    "a": 0.04762670119825431,
+    "b": 3.6266364836779514,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "area error"
+    ],
+    "a": 0.004452484997808792,
+    "b": 1.563370024662808,
+    "c": 1301.986195498148,
+    "selected": false
+   },
+   {
+    "features": [
+     "smoothness error",
+     "concave points error"
+    ],
+    "a": 8.701867458105796e-06,
+    "b": 5.92075364906562e-06,
+    "c": 4.1511919142989865e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "smoothness error",
+     "symmetry error"
+    ],
+    "a": 8.701867458105796e-06,
+    "b": 1.0498486340760744e-05,
+    "c": 7.949618737876353e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "smoothness error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 3.0396875458389602e-06,
+    "c": 8.701867458105796e-06,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "concavity error"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.00050078971521886,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "compactness error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 9.365089226144419e-05,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "compactness error"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 7.657926778429834e-05,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "compactness error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 4.422549791488379e-05,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "worst perimeter"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.21703899492849218,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "worst compactness"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.0023229784846276694,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "worst concavity"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.002862966455872833,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "worst concave points"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.0007010225842159602,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "compactness error",
+     "worst symmetry"
+    ],
+    "a": 0.0003706187662886801,
+    "b": 0.00042937068600803216,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "compactness error"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.00022248225185068923,
+    "c": 0.0003706187662886801,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "concavity error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0001622975930926376,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "concavity error"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 9.298016605653027e-05,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "concavity error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 7.421444367465653e-05,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "worst compactness"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.0027065740688406864,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "worst concavity"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.0045478712992515005,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "concavity error",
+     "worst concave points"
+    ],
+    "a": 0.001030243868158835,
+    "b": 0.000971040001155746,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "concavity error"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.00028616678468171064,
+    "c": 0.001030243868158835,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "symmetry error"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 1.9345830438498124e-05,
+    "c": 7.949618737876353e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "concave points error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 1.2325363779247676e-05,
+    "c": 4.1511919142989865e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst radius"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.011544060786345144,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst perimeter"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.08882139023288417,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst area"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 1.2642037865412217,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst compactness"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0005023382453203879,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst concavity"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.000754706984917089,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst concave points"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 0.0002591495217891574,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "concave points error",
+     "worst fractal dimension"
+    ],
+    "a": 4.1511919142989865e-05,
+    "b": 4.13460972417678e-05,
+    "c": 0.0003584333532649359,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "symmetry error"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 9.870503330812432e-06,
+    "c": 7.949618737876353e-05,
+    "selected": false
+   },
+   {
+    "features": [
+     "symmetry error",
+     "worst symmetry"
+    ],
+    "a": 7.949618737876353e-05,
+    "b": 0.0002816207946973282,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "worst compactness"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 0.00019613292911258059,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "worst concavity"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 0.00027019579373647036,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "fractal dimension error",
+     "worst fractal dimension"
+    ],
+    "a": 7.958250667293192e-06,
+    "b": 3.059874311102413e-05,
+    "c": 0.0003584333532649359,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "worst texture"
+    ],
+    "a": 22.469313810097955,
+    "b": 9.678834499703301,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "worst perimeter"
+    ],
+    "a": 22.469313810097955,
+    "b": 156.07564524814893,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst radius",
+     "worst area"
+    ],
+    "a": 22.469313810097955,
+    "b": 2530.0543089937314,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "worst radius"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.4008376108805394,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "worst radius"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.5970875228365771,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst radius"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.2510771379393451,
+    "c": 22.469313810097955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst texture",
+     "worst perimeter"
+    ],
+    "a": 38.8424905203774,
+    "b": 70.27672997308247,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst texture",
+     "worst area"
+    ],
+    "a": 38.8424905203774,
+    "b": 1040.3254235343702,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "worst texture"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.41093678306172166,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "worst texture"
+    ],
+    "a": 0.04762670119825431,
+    "b": 0.5398917077952549,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst texture"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.14890550638960784,
+    "c": 38.8424905203774,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst perimeter",
+     "worst area"
+    ],
+    "a": 1100.813539199011,
+    "b": 17576.78324397794,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "worst perimeter"
+    ],
+    "a": 0.02922732068559955,
+    "b": 3.138379263681081,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "worst perimeter"
+    ],
+    "a": 0.04762670119825431,
+    "b": 4.5245411307304675,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst perimeter"
+    ],
+    "a": 0.004452484997808792,
+    "b": 1.824363693455421,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst symmetry",
+     "worst perimeter"
+    ],
+    "a": 0.004357346565819008,
+    "b": 0.699075959296875,
+    "c": 1100.813539199011,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "worst area"
+    ],
+    "a": 0.02922732068559955,
+    "b": 43.06606707720091,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concavity",
+     "worst area"
+    ],
+    "a": 0.04762670119825431,
+    "b": 65.17904533265792,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst area"
+    ],
+    "a": 0.004452484997808792,
+    "b": 27.65625956155604,
+    "c": 291168.41836499516,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "worst compactness"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.002216037067559617,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "worst concavity"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.002551450653780324,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "worst concave points"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.0008200519407489616,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst smoothness",
+     "worst symmetry"
+    ],
+    "a": 0.0005093959823737324,
+    "b": 0.0007801762489572678,
+    "c": 0.004357346565819008,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "worst smoothness"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.00025825938479889224,
+    "c": 0.0005093959823737324,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst compactness",
+     "worst concavity"
+    ],
+    "a": 0.02922732068559955,
+    "b": 0.03398339574416154,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst compactness"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.009327761932396868,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst symmetry",
+     "worst compactness"
+    ],
+    "a": 0.004357346565819008,
+    "b": 0.007485323106681232,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "worst compactness"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.002684112194646589,
+    "c": 0.02922732068559955,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst concave points",
+     "worst concavity"
+    ],
+    "a": 0.004452484997808792,
+    "b": 0.012448824322685955,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst symmetry",
+     "worst concavity"
+    ],
+    "a": 0.004357346565819008,
+    "b": 0.008213737960090638,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "worst concavity"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.003054080466374299,
+    "c": 0.04762670119825431,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst symmetry",
+     "worst concave points"
+    ],
+    "a": 0.004357346565819008,
+    "b": 0.0024938211825629307,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "worst concave points"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.0007033902860392497,
+    "c": 0.004452484997808792,
+    "selected": false
+   },
+   {
+    "features": [
+     "worst fractal dimension",
+     "worst symmetry"
+    ],
+    "a": 0.0003584333532649359,
+    "b": 0.0007203996104522666,
+    "c": 0.004357346565819008,
+    "selected": false
+   }
+  ],
+  "diabetes": [
+   {
+    "features": [
+     "age",
+     "bp"
+    ],
+    "a": 173.97584905660392,
+    "b": 63.78490566037736,
+    "c": 186.38578032039885,
+    "selected": false
+   },
+   {
+    "features": [
+     "s6",
+     "age"
+    ],
+    "a": 122.27990032039872,
+    "b": 44.68754716981134,
+    "c": 173.97584905660392,
+    "selected": false
+   },
+   {
+    "features": [
+     "sex",
+     "s4"
+    ],
+    "a": 0.24919900320398708,
+    "b": 0.1908536845852615,
+    "c": 1.4950136504093998,
+    "selected": false
+   },
+   {
+    "features": [
+     "bmi",
+     "bp"
+    ],
+    "a": 18.44122833748664,
+    "b": 22.860982912068355,
+    "c": 186.38578032039885,
+    "selected": false
+   },
+   {
+    "features": [
+     "s4",
+     "bmi"
+    ],
+    "a": 1.4950136504093998,
+    "b": 1.6856986970452112,
+    "c": 18.44122833748664,
+    "selected": false
+   },
+   {
+    "features": [
+     "s5",
+     "bmi"
+    ],
+    "a": 0.2510185146708438,
+    "b": 0.7316091176931298,
+    "c": 18.44122833748664,
+    "selected": false
+   },
+   {
+    "features": [
+     "bmi",
+     "s6"
+    ],
+    "a": 18.44122833748664,
+    "b": 17.344092559629765,
+    "c": 122.27990032039872,
+    "selected": false
+   },
+   {
+    "features": [
+     "s5",
+     "bp"
+    ],
+    "a": 0.2510185146708438,
+    "b": 2.411991001637591,
+    "c": 186.38578032039885,
+    "selected": false
+   },
+   {
+    "features": [
+     "s6",
+     "bp"
+    ],
+    "a": 122.27990032039872,
+    "b": 57.37349590601637,
+    "c": 186.38578032039885,
+    "selected": false
+   },
+   {
+    "features": [
+     "s2",
+     "s1"
+    ],
+    "a": 919.4414154503392,
+    "b": 919.1957208971162,
+    "c": 1149.1917977928085,
+    "selected": true
+   },
+   {
+    "features": [
+     "s4",
+     "s1"
+    ],
+    "a": 1.4950136504093998,
+    "b": 23.033720469918116,
+    "c": 1149.1917977928085,
+    "selected": false
+   },
+   {
+    "features": [
+     "s5",
+     "s1"
+    ],
+    "a": 0.2510185146708438,
+    "b": 8.292245045211818,
+    "c": 1149.1917977928085,
+    "selected": false
+   },
+   {
+    "features": [
+     "s4",
+     "s2"
+    ],
+    "a": 1.4950136504093998,
+    "b": 25.56554268422926,
+    "c": 919.4414154503392,
+    "selected": false
+   },
+   {
+    "features": [
+     "s5",
+     "s4"
+    ],
+    "a": 0.2510185146708438,
+    "b": 0.34684273469562127,
+    "c": 1.4950136504093998,
+    "selected": false
+   },
+   {
+    "features": [
+     "s4",
+     "s6"
+    ],
+    "a": 1.4950136504093998,
+    "b": 5.024861374154505,
+    "c": 122.27990032039872,
+    "selected": false
+   },
+   {
+    "features": [
+     "s5",
+     "s6"
+    ],
+    "a": 0.2510185146708438,
+    "b": 2.1193967191171237,
+    "c": 122.27990032039872,
+    "selected": false
+   }
+  ],
+  "air_quality": [
+   {
+    "features": [
+     "PT08.S1(CO)",
+     "PT08.S2(NMHC)"
+    ],
+    "a": 44653.43835575005,
+    "b": 48012.481460744995,
+    "c": 65483.20997062887,
+    "selected": false
+   },
+   {
+    "features": [
+     "PT08.S1(CO)",
+     "PT08.S4(NO2)"
+    ],
+    "a": 44653.43835575005,
+    "b": 47831.344116473236,
+    "c": 71957.81898620792,
+    "selected": false
+   },
+   {
+    "features": [
+     "PT08.S1(CO)",
+     "PT08.S5(O3)"
+    ],
+    "a": 44653.43835575005,
+    "b": 67370.64639441315,
+    "c": 128806.73512804644,
+    "selected": true
+   },
+   {
+    "features": [
+     "PT08.S2(NMHC)",
+     "PT08.S4(NO2)"
+    ],
+    "a": 65483.20997062887,
+    "b": 61521.13986499372,
+    "c": 71957.81898620792,
+    "selected": false
+   },
+   {
+    "features": [
+     "PT08.S2(NMHC)",
+     "PT08.S5(O3)"
+    ],
+    "a": 65483.20997062887,
+    "b": 82850.48078214593,
+    "c": 128806.73512804644,
+    "selected": false
+   },
+   {
+    "features": [
+     "PT08.S4(NO2)",
+     "PT08.S5(O3)"
+    ],
+    "a": 71957.81898620792,
+    "b": 81024.52371797223,
+    "c": 128806.73512804644,
+    "selected": false
+   }
+  ]
+ },
+ "initial": {
+  "31201": {
+   "angles": [
+    "-0x1.3f122ad24d6d6p+0",
+    "-0x1.8cdf0b81a9408p-2",
+    "0x1.8d2f61ad70680p-1",
+    "-0x1.1e0e3c257b408p+0",
+    "0x1.08053df1bb750p-3",
+    "-0x1.8466c55638dffp+0",
+    "-0x1.3916178d08680p-5",
+    "-0x1.b55d297753400p-10",
+    "0x1.fe838db3be1a0p-4",
+    "-0x1.718ecb59105a4p+0",
+    "0x1.380f4dd6ce076p+0",
+    "0x1.597123711c638p-2",
+    "-0x1.4d6110c595c67p+0",
+    "0x1.252173f1dcb72p+0",
+    "-0x1.6c50349b6debdp+0",
+    "0x1.ba3dc98d13390p-3",
+    "-0x1.3f870515e7a73p+0",
+    "-0x1.44d6fcc2f85a4p-2",
+    "0x1.84a96bf9bffc2p+0",
+    "-0x1.2966d519ce80bp-1",
+    "-0x1.52f050693b5fbp+0",
+    "0x1.101bd5b1375a2p+0",
+    "-0x1.458d9821e6270p-4",
+    "0x1.7499a059a73f8p+0",
+    "0x1.4d763eebe70fcp-1",
+    "-0x1.7f84994f2672ep-1",
+    "0x1.dcf5e20260d94p-1",
+    "0x1.52a9589909b86p+0",
+    "-0x1.353edd1dd0caep+0",
+    "-0x1.f8eea4b633fe1p-1",
+    "-0x1.fd0f2f9abb410p-3",
+    "0x1.75ca8594a2f40p-5",
+    "0x1.ee66b47c9d428p-2",
+    "0x1.03db7347abedep+0",
+    "0x1.bb88abef22944p-1",
+    "0x1.5fc1c6cb55e00p-9",
+    "0x1.6fb86b09dc21ap+0",
+    "0x1.72346cd4619a0p-5",
+    "-0x1.3d59614470d4ap-1",
+    "-0x1.3982d9579d1b8p-2",
+    "0x1.014b104089680p+0",
+    "-0x1.a3bcf7430df95p-1",
+    "0x1.cd60cb81f0960p-3",
+    "0x1.4ff1918e02e14p-1",
+    "0x1.21e3d3431f676p+0",
+    "0x1.0917aaeb40aa2p+0",
+    "-0x1.893e4b2e72c40p-6",
+    "0x1.8fe47c1be49e8p+0",
+    "0x1.46a03cd877884p+0",
+    "0x1.3018ce8148378p+0",
+    "0x1.3fcb11a41e8b0p-4",
+    "-0x1.249cddd1d9ac9p-1",
+    "0x1.55a855fa049aep+0",
+    "-0x1.06a039c7729f8p-2",
+    "-0x1.8e22debab424cp+0",
+    "-0x1.a0c69a7648857p-1",
+    "0x1.9b96b4b490a28p-1",
+    "-0x1.47d2ed47efd04p+0",
+    "-0x1.7e2829c00e7cdp+0",
+    "-0x1.240cb19469b40p-3",
+    "0x1.1c758f02afe12p+0",
+    "0x1.2e8376fe1a5f4p+0",
+    "-0x1.5e6d66427e9fcp+0",
+    "0x1.a5ea488e1a400p-9"
+   ],
+   "runs": [
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      37,
+      38,
+      41,
+      43,
+      44,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      67,
+      69,
+      70,
+      73,
+      74,
+      76,
+      78,
+      81,
+      83,
+      84,
+      86,
+      89,
+      91,
+      92,
+      95,
+      97,
+      99,
+      100,
+      102,
+      105,
+      106,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118,
+      121,
+      123,
+      125,
+      126
+     ],
+     "norm": 3.6872914861244923
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      12,
+      14,
+      16,
+      19,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      33,
+      34,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      59,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      73,
+      74,
+      77,
+      78,
+      80,
+      83,
+      84,
+      86,
+      88,
+      90,
+      92,
+      95,
+      97,
+      99,
+      100,
+      103,
+      105,
+      106,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      120,
+      123,
+      125,
+      126
+     ],
+     "norm": 4.423104858861075
+    }
+   ]
+  },
+  "31202": {
+   "angles": [
+    "0x1.1d5addcdf4048p-2",
+    "0x1.5d949f71cf630p-1",
+    "0x1.c457c13e0eb08p-1",
+    "-0x1.12625730279c0p+0",
+    "-0x1.3f316be49ff9ap-1",
+    "-0x1.426f81560a170p+0",
+    "-0x1.0e9fa2995044cp-1",
+    "-0x1.41f83709d3340p-2",
+    "0x1.6efe4a8ce4e4ap+0",
+    "0x1.4ab7fb75b2884p-1",
+    "-0x1.2f3a131c67374p-2",
+    "-0x1.1efbd316388ccp-2",
+    "-0x1.35d12abc1afe2p+0",
+    "-0x1.4b62081a6db98p+0",
+    "0x1.392ceba5ee2ecp+0",
+    "0x1.740ad1baf9c3ap+0",
+    "-0x1.9b98ade2e6218p-3",
+    "-0x1.35830e2c0e800p-7",
+    "0x1.653d0b9e8ecf6p+0",
+    "0x1.08a8fccbd01fep+0",
+    "-0x1.a3af116d93240p-3",
+    "0x1.e299d2e51eb80p-1",
+    "-0x1.32a2ab8978259p+0",
+    "0x1.484d591d3fc46p+0",
+    "0x1.cf8ae5b52dcc4p-1",
+    "0x1.8476a306d6592p+0",
+    "0x1.22274ded85b40p+0",
+    "0x1.5d94e1020054ap+0",
+    "-0x1.b51f65a7d78efp-1",
+    "-0x1.c3672adb1fdd0p-3",
+    "-0x1.e7349d7e82cfdp-1",
+    "0x1.4b9468754e506p+0",
+    "-0x1.ae38552476a20p-5",
+    "0x1.0d43ce5728fc0p-3",
+    "0x1.7b8b7f173d580p-6",
+    "-0x1.112600d2aa08ep-1",
+    "-0x1.98dad14d5479fp-1",
+    "0x1.6c05da2a48ef6p+0",
+    "0x1.92fd63177e4c0p-2",
+    "-0x1.5407a3e713025p+0",
+    "0x1.1e37f8cfb9f74p+0",
+    "0x1.5b8dabd232a80p+0",
+    "-0x1.df710ae431469p-1",
+    "-0x1.1ec212ea0cec8p-1",
+    "-0x1.b35ac8029a180p-4",
+    "-0x1.106ad8675ead4p-1",
+    "0x1.423725d149920p-1",
+    "0x1.e0ee3f0884aa0p-1",
+    "-0x1.bff22d256dea8p-2",
+    "-0x1.24f24bc5d1f24p-2",
+    "-0x1.a44f6d56afd78p-2",
+    "0x1.77b869a2001a8p-1",
+    "-0x1.9182ab96e7630p-1",
+    "-0x1.5b9f49a78cf4cp-1",
+    "0x1.46db203ce64a2p+0",
+    "-0x1.462ee3def6243p-1",
+    "-0x1.622695d50ead0p+0",
+    "0x1.7172836786f00p-4",
+    "-0x1.362edd5d3365ep+0",
+    "-0x1.0b79058ccf200p-6",
+    "-0x1.147acc4e01e28p-2",
+    "0x1.5b96ba0b6e8c2p+0",
+    "0x1.c6f4e9db0d2c0p-2",
+    "-0x1.d81196fe0b6d0p-3"
+   ],
+   "runs": [
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      5,
+      7,
+      8,
+      11,
+      12,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      70,
+      73,
+      75,
+      76,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      90,
+      92,
+      95,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      109,
+      110,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 3.9787405760687564
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20,
+      22,
+      25,
+      27,
+      29,
+      31,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      51,
+      52,
+      55,
+      57,
+      58,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      73,
+      75,
+      76,
+      79,
+      80,
+      83,
+      85,
+      87,
+      88,
+      91,
+      92,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      113,
+      114,
+      117,
+      118,
+      120,
+      123,
+      124,
+      126
+     ],
+     "norm": 4.677381585553708
+    }
+   ]
+  },
+  "31203": {
+   "angles": [
+    "-0x1.ae7b790eb4320p-3",
+    "0x1.845416d0e59b2p+0",
+    "0x1.2354931558736p+0",
+    "0x1.63c5d15741166p+0",
+    "0x1.908ec1d071634p-1",
+    "0x1.8192706778bb4p-1",
+    "-0x1.214c5eb16c3b2p+0",
+    "-0x1.01e35f72d1888p-2",
+    "-0x1.275aa08322cd1p+0",
+    "-0x1.530d86e9d73ecp-2",
+    "0x1.4b21f7051333cp-1",
+    "-0x1.85e63e5c3c0ccp+0",
+    "0x1.624fc59e9db28p+0",
+    "-0x1.86176ba987ce1p-1",
+    "-0x1.29f8a0a7424b0p-3",
+    "0x1.a383777b05a98p-1",
+    "-0x1.0f911d2ee911bp+0",
+    "-0x1.7205c79561849p+0",
+    "0x1.0d10eb5302e50p+0",
+    "0x1.13c775494fc34p+0",
+    "-0x1.fc8635ad83c04p-2",
+    "-0x1.fb13a47085e0bp-1",
+    "-0x1.a245523edf74fp-1",
+    "0x1.f6dc64d54c604p-1",
+    "0x1.72d8d195a78c4p-2",
+    "0x1.445f36f5831ecp-2",
+    "-0x1.5efb1cc0fe083p+0",
+    "-0x1.d39bf2ef76ccep-1",
+    "-0x1.70620eb236087p-1",
+    "-0x1.fc4d3b0b6f46dp-1",
+    "-0x1.0914fc3127ca6p+0",
+    "-0x1.3c5d6856b3c67p+0",
+    "-0x1.19813cb4045ddp+0",
+    "-0x1.0159955ce8824p+0",
+    "0x1.45235b03be680p-1",
+    "-0x1.69279c43549bdp+0",
+    "0x1.085be3e34cebap+0",
+    "0x1.6e18c0a448feep+0",
+    "-0x1.5fc85dbee268dp-1",
+    "0x1.1b788e86233c0p-2",
+    "-0x1.0443a79bd8078p-1",
+    "-0x1.9a5b436453e07p-1",
+    "0x1.4dcf4fdd02090p+0",
+    "0x1.0e4d4a41a0f94p-1",
+    "0x1.624b99d6f13d2p+0",
+    "-0x1.71bdc75156a50p-3",
+    "-0x1.4b863a7175002p+0",
+    "0x1.695b95266c694p-2",
+    "-0x1.23df6cedf21dap-1",
+    "0x1.3b5f2bbecfd58p-3",
+    "-0x1.93df008c4bc3dp-1",
+    "-0x1.9e4fe7f48e3b8p-3",
+    "-0x1.090c9a1e4296dp+0",
+    "0x1.de06ee2d987a0p-1",
+    "0x1.121ef279fcb3ep+0",
+    "-0x1.6d59b71d543fbp+0",
+    "0x1.b0a7728c46090p-3",
+    "0x1.0106e744daefep+0",
+    "0x1.8f8c1379efef4p+0",
+    "-0x1.2d9ece34489eep+0",
+    "-0x1.88c174105146ap+0",
+    "-0x1.b32b83dcde029p-1",
+    "0x1.78a3c4007dee4p-1",
+    "-0x1.d0effe291e996p-1"
+   ],
+   "runs": [
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      73,
+      75,
+      76,
+      78,
+      80,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96,
+      98,
+      101,
+      102,
+      105,
+      107,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.532607049906067
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      10,
+      13,
+      14,
+      17,
+      18,
+      20,
+      23,
+      25,
+      27,
+      28,
+      30,
+      33,
+      35,
+      36,
+      38,
+      41,
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      68,
+      71,
+      72,
+      75,
+      77,
+      78,
+      81,
+      83,
+      85,
+      86,
+      89,
+      90,
+      93,
+      94,
+      97,
+      98,
+      101,
+      102,
+      105,
+      106,
+      108,
+      111,
+      112,
+      114,
+      117,
+      119,
+      121,
+      123,
+      124,
+      127
+     ],
+     "norm": 3.8889239526258392
+    }
+   ]
+  },
+  "31204": {
+   "angles": [
+    "-0x1.8765cc02b3e8cp-2",
+    "0x1.aac5e227f3328p-1",
+    "-0x1.f27dcf51bc45ap-1",
+    "0x1.ff6200069ade8p-1",
+    "-0x1.5b8bbc51c77a1p+0",
+    "-0x1.8e27be398cb9cp+0",
+    "0x1.5556901b28920p-5",
+    "-0x1.3e9d259d45314p-2",
+    "-0x1.2bda4e255d472p+0",
+    "-0x1.eaf283a908f55p-1",
+    "-0x1.86e7e662eb05dp+0",
+    "0x1.4a404d4eb5a1cp-2",
+    "-0x1.05d1a855dfe0cp-2",
+    "0x1.6604017d20706p+0",
+    "-0x1.acbd6bfbed5dfp-1",
+    "0x1.f107eece34b18p-1",
+    "-0x1.28e393a2b5ea1p+0",
+    "-0x1.46aa53cd1d77dp-1",
+    "-0x1.44c6ca8011c51p-1",
+    "0x1.7c4a3ff01e530p-1",
+    "0x1.1fba4c5450464p-1",
+    "-0x1.751cdc22f26c3p-1",
+    "0x1.3581dd619d21ep+0",
+    "-0x1.d35d38071c6ccp-1",
+    "-0x1.692b7b2688838p-2",
+    "0x1.e89d915facf30p-2",
+    "-0x1.a318949d503f0p-1",
+    "-0x1.cb913a613bbc9p-1",
+    "-0x1.4cedd2c2f5bd4p-1",
+    "0x1.0484bcc07d56cp+0",
+    "0x1.474ce2883732ap+0",
+    "-0x1.188f69c584d3dp+0",
+    "-0x1.2d51726592aa1p-1",
+    "0x1.8445c0ebd4068p-1",
+    "0x1.b95ec478edc68p-3",
+    "-0x1.ffb7fee860d48p-1",
+    "0x1.2d6f1ca42ab20p-1",
+    "-0x1.c0a982bd712c0p-4",
+    "-0x1.84602f81bfc1bp+0",
+    "-0x1.856a8ba09b399p+0",
+    "-0x1.1e8e7310c46e6p+0",
+    "-0x1.16caf964774d4p-1",
+    "-0x1.4bb3f536e92f5p-1",
+    "-0x1.538b7af2c5d90p-3",
+    "0x1.21c9247193fd8p-1",
+    "0x1.34cac3ebab69ap+0",
+    "0x1.33af443e83604p-2",
+    "-0x1.e76ec12429e10p-1",
+    "-0x1.3991977944a36p+0",
+    "-0x1.3f449afe76ca5p+0",
+    "-0x1.821f38bd61bbep+0",
+    "0x1.15f41101c47fap+0",
+    "0x1.740b2a7b0ebe4p+0",
+    "0x1.494aca8b8ad38p+0",
+    "-0x1.8e4b9d71a627bp-1",
+    "0x1.3cfbefaf99114p-2",
+    "0x1.dbc3bc3dd47b0p-2",
+    "0x1.7dfba561eb982p+0",
+    "0x1.175331ebe0f5ap+0",
+    "-0x1.656e673e21788p+0",
+    "0x1.9161f7bf48964p-1",
+    "-0x1.0b69e3b5ee9eep-1",
+    "-0x1.e80f64435ca40p-6",
+    "-0x1.b77f448bea5d6p-1"
+   ],
+   "runs": [
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 0,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 0,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      31,
+      33,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      56,
+      59,
+      61,
+      63,
+      64,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      82,
+      84,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      108,
+      110,
+      112,
+      115,
+      117,
+      119,
+      120,
+      122,
+      124,
+      127
+     ],
+     "norm": 4.518371409292843
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    },
+    {
+     "orientation": 1,
+     "corpus": "shakespeare",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31001,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31002,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    },
+    {
+     "orientation": 1,
+     "corpus": "wikitext2",
+     "base": 31003,
+     "pivot": [
+      0,
+      2,
+      5,
+      6,
+      9,
+      11,
+      12,
+      14,
+      17,
+      19,
+      21,
+      22,
+      24,
+      27,
+      29,
+      30,
+      33,
+      35,
+      37,
+      38,
+      40,
+      43,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      61,
+      63,
+      65,
+      66,
+      68,
+      71,
+      72,
+      74,
+      77,
+      79,
+      81,
+      83,
+      85,
+      86,
+      88,
+      91,
+      92,
+      95,
+      97,
+      99,
+      101,
+      102,
+      105,
+      107,
+      109,
+      110,
+      112,
+      115,
+      116,
+      119,
+      120,
+      123,
+      124,
+      127
+     ],
+     "norm": 4.0898277267824925
+    }
+   ]
+  }
+ },
+ "sha256": {
+  "additional_data_results.json": "fe202a005f1ea8f9d1efb0c960e665956ff1f27b9f11a915ac268e3da06e3c99",
+  "additional_projection_learning_results.json": "86f4a67e25eca2d7000e96d2b03decef3f9f431ad6dda0979dff4d8219878f65",
+  "air_quality_results.json": "3425a64cd45b224908e3cd860096f6126154c203d70e03a6a8cf7a52bb5f9011",
+  "language/general_subspace/protocol_frozen.json": "b9014f3c6ae81ec934cd0d024b0f5194f1c133d0dbda7f2625c8ed22500740a6",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair0_31201_fixed_sgd_4.json": "21fef34fc44961045ce5c1258570a08a8d8f2c2d8a211524730c653dc1c177f7",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair0_31201_fixed_sgd_4.json": "1eed190f5a6a5820f768028457915d11498f754888f9929006ba5eb916354ca5",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair0_31201_fixed_sgd_4.json": "999694891800280c2f79e4fac84e74e308851ace56459de74fb5ef79a769a8af",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair0_31201_fixed_sgd_4.json": "ade1e201f9c1a7dafd3bf3d5d0f8da032e0be6dc2e297dde1728549cb8a29edd",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair0_31201_fixed_sgd_4.json": "7e10c6559dc494c1d8a1602786ee6795dd50afd15bfeabe0dad947fd45deafaa",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair0_31201_fixed_sgd_4.json": "3a1258388b8cd941bb94d853015a043453008a92605dd9910723f1cae3617170",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair1_31201_fixed_sgd_4.json": "29e1b200d13504b5126feb3b4b48b1fbf5a408903ea3901692a4f6670aa17201",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair1_31201_fixed_sgd_4.json": "5a78be42b910b2a7dc782a8ff92865c1aa5df06d7db6065adb93c96b78290db4",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair1_31201_fixed_sgd_4.json": "0404dd63886cf256f7eec3a042fd535978078ab9b1943fc2e181e9cef76a6cde",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair1_31201_fixed_sgd_4.json": "8c3eb87106cc859bbebf5d62d59173e02ddd31a883fedeb052637b639a1a51b7",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair1_31201_fixed_sgd_4.json": "c7335b8d86d766986819feb3eeda64ef3615a8ea8cc06dd67cfdc284300dc246",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair1_31201_fixed_sgd_4.json": "331949e73477e348c691317f709e0e9fb886dd735dc2249d6333f8c1a3fede3b",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair0_31202_fixed_sgd_4.json": "cb4541e90e75be734904ee5583bae7e6565f014a906ad742eb2a6a057fbe85bb",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair0_31202_fixed_sgd_4.json": "3652dbc4e8d3b352e6d5eb7e50b888edcfbc6f870a160352cd879378e959ca14",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair0_31202_fixed_sgd_4.json": "6e39a2310671962df006b3bab3e8f554980b30b9260a317b76033ff6606a40a1",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair0_31202_fixed_sgd_4.json": "bf44d82ab528efbcf2cbb71d9cf639a342c71860739aeb19d73af7ce6610a311",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair0_31202_fixed_sgd_4.json": "c1cbb28fb6a561606ab3ff25dc2e4caf1badce005cdcd3a5555548246dade4c3",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair0_31202_fixed_sgd_4.json": "a5edb88709c8cff09d07e823b08041ce238466ad03c29f5091a660a84f394d03",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair1_31202_fixed_sgd_4.json": "0a7c153aa5db7a938007c198b427ee4b404f46be24993c2c3d7803a8fd8ac8b7",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair1_31202_fixed_sgd_4.json": "323bd0e596325828f2121e6e46b24dd437d106d1e33149a83e75c45dd4fb65d8",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair1_31202_fixed_sgd_4.json": "f2093f4a0789fda108fb096b509b0cbbe8e36385041db573c0a6237995bf9c1e",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair1_31202_fixed_sgd_4.json": "6d2ed3ae407d7fa2ba17b86c579225f5efa35723dd6a2361bdb17aaaae974763",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair1_31202_fixed_sgd_4.json": "5a3e8f948f5d6c143ab4a82ecf5ee2c4d2cc45388dbcf5a6c0b9a4d78f6d7957",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair1_31202_fixed_sgd_4.json": "32562555fb482ca4f2459485aabb1c3140e036afb15ca8020958e8802a9a7e70",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair0_31203_fixed_sgd_4.json": "4ebb29ffba9fde2817f54bf7f8babd3a31c1a8cd9a98298424fb56f786c7064b",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair0_31203_fixed_sgd_4.json": "6569324f92b230ee72d621a2f6d1827a9596a11ab6c55cfe65387e16d119f702",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair0_31203_fixed_sgd_4.json": "f5916526c35d512a3f25a4c3e6ce1fb3a08d8fac09e4aec9a20c63237caeaa46",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair0_31203_fixed_sgd_4.json": "58e7c6952669ffc57bd2b4d691337c7506e3ff94877ad5517c5dd1ec1e84b067",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair0_31203_fixed_sgd_4.json": "52ff262cc0588ac29dddbfac7aab3fd079d5c5532b998425f4b3d38fcb44a9b3",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair0_31203_fixed_sgd_4.json": "475b8d2c9c2ab56e9ff345dcfa61b19f9240c4d3459926093bc69a97a73090a6",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair1_31203_fixed_sgd_4.json": "d3344c85f1faf122df4380b621d11d3d34ac7b80cc43e9c6ce874fd49beaede2",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair1_31203_fixed_sgd_4.json": "c7cb735be1655d2920ecfb7ab57046110e64a7056376bfa3532e856d3963d28c",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair1_31203_fixed_sgd_4.json": "28a9d838fb1999a8f1d306bf43c4cd700ec0107fad094b74f6a40efb8f35c6a0",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair1_31203_fixed_sgd_4.json": "9b8f03f2f77380c82a4fbc71077cb9214f83a76abd3115b690cf9e2270ac354e",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair1_31203_fixed_sgd_4.json": "433b48dedd9507c95ef71d3ea31e7e05da3d31459870bacd27413db23f50d167",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair1_31203_fixed_sgd_4.json": "135316d3f37383b9896640f3f17c3028d8f8e5187365a355a6f768518ba25283",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair0_31204_fixed_sgd_4.json": "32a163b1636b7a143485380ce0959e50b8082470ac99db5afbbb4978cbfd357b",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair0_31204_fixed_sgd_4.json": "451e3ed8c7593aef240892e721fece0361e5ff101c27eb92545ca4ba77e5b0cd",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair0_31204_fixed_sgd_4.json": "33ee179a1fda1dbd92e98823480ccd2e7a96b40e371bd1e1305bd2de5ebccb2a",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair0_31204_fixed_sgd_4.json": "454c108da1450ba2083a8bc4fb2f6256ad7ebea086b17d4a95c24aefb9ba8767",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair0_31204_fixed_sgd_4.json": "d48328a8e2fc193b9fac0a91385f5a35255ddf923639d3bf5039c90986d47f3b",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair0_31204_fixed_sgd_4.json": "4866b3a6a1a8ae3572462f29a5861fbddb917c94a779f31c7e06fa926fb733af",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31001_pair1_31204_fixed_sgd_4.json": "32b3f605bc3f3726ab476c34839fe131732a44afc8f863fdd33aca75e58c79c9",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31002_pair1_31204_fixed_sgd_4.json": "0840781ff6d77e6ecae72c89972b782190c0f66a919abc6b18eca3e11d6dbfd7",
+  "language/reconstruction_gr64/eval/eval_shakespeare_31003_pair1_31204_fixed_sgd_4.json": "753a77b1ea4ef5d226bdc63bce0234dcf238b71014a271f0befb93fb20b00d09",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31001_pair1_31204_fixed_sgd_4.json": "b4af586cca447d9e213822a84f85624113ea4ddf11f98a79b35903f1a506a1fa",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31002_pair1_31204_fixed_sgd_4.json": "c48d634a9c0f3fa4a1f38f0ef149483c8bf876cf8fdbebf4953d12e547c625ff",
+  "language/reconstruction_gr64/eval/eval_wikitext2_31003_pair1_31204_fixed_sgd_4.json": "1353f35a14c11e68eb0cd13c09a0d8e88342e2019f6b6f9b24a60723e04eadb9"
+ }
+}

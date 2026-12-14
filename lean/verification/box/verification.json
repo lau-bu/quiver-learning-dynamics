@@ -1,0 +1,34 @@
+{
+  "files": {
+    "BoxCheck.lean": "9eb86fd9406d6c9d95253534ca4fb1e40a2742c5b62e0bef62f5bc65917727ca",
+    "PaperCheck.lean": "50cd5e30ed6673b09333bfe3ad16ff4fe4853a3b8d952f86598bb69352c60611",
+    "BoxExample.lean": "d2d1974fc1b3d68792b90f587cb15deff2226bfdf32c5e7c99fc7693d9634e3c",
+    "BoolQRows.lean": "48d822338ad33108e003d3a77b6b5f27991b2633723b627971c2ed952f5a21ed",
+    "verification/boolq/rows.txt": "f0d7cb783da1aa124c90cf460ca9dfcbb23869c66eb3eebbfd140f82fed10c39",
+    "verification/boolq/verification.json": "c3aac2bf5a2b65292e43554000c52ed06855eb8b1961d5dc2617ec41c9bf503e",
+    "verification/audit.json": "70b36c6b068492039db9c629a23ee779b042c22665868dc0583d6df341c57541"
+  },
+  "axioms": {
+    "Divergence.BoxCheck.bounds": [
+      "propext",
+      "bounds._native.native_decide.ax_1_1"
+    ],
+    "Divergence.PaperCheck.bounds": [
+      "propext",
+      "bounds._native.native_decide.ax_1_1"
+    ],
+    "Divergence.BoxExample.alternate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoxCheck.bounds._native.native_decide.ax_1_1"
+    ],
+    "Divergence.BoxExample.run16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "BoolQRows.passed._native.native_decide.ax_1_1",
+      "PaperCheck.bounds._native.native_decide.ax_1_1"
+    ]
+  }
+}

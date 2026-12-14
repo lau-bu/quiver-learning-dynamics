@@ -1,0 +1,87 @@
+{
+  "name": "Gr(64,128) centered feature reconstruction",
+  "data": "All six frozen feature caches, old split assignments. Center each split by the training mean.",
+  "old_protocol_sha256": "b9014f3c6ae81ec934cd0d024b0f5194f1c133d0dbda7f2625c8ed22500740a6",
+  "parent_manifest": "03cc1a4b4569dd663cc829e798696fb5f6eaf88d48209109928e1d86fbe2f57a",
+  "features": {
+    "overnight\\shakespeare\\base_31001\\features.npz": "52c5f3bbd46550be2aed5b232c15aaf802e951073475cb22c391f50708fa875e",
+    "overnight\\shakespeare\\base_31002\\features.npz": "29d2c21d4fb9c5097500ca84cff3e32f88e1d7864f5faedcb8c21c91ad637066",
+    "overnight\\shakespeare\\base_31003\\features.npz": "481c3ca0cb37354967d1587c75140b955a5830bf7461736a8a64e267b63ac15e",
+    "overnight\\wikitext2\\base_31001\\features.npz": "0430785bd466dad4ee9287331d3baff63a6f9b6b98d7748ed4cc1490d9082510",
+    "overnight\\wikitext2\\base_31002\\features.npz": "196bf0fe78356ae9578bdfe423e2139e68913cec3352261cb40bcfd92e04103f",
+    "overnight\\wikitext2\\base_31003\\features.npz": "9a24c48db91e5d28dbcf61cd86c8e3af479dc7e99206df845d10e4037546ddee"
+  },
+  "code": {
+    "core.py": "79a94622b69ba61d1aa264c09f9bb4c447a59781d829d3a4d376a261d53aea16",
+    "run.py": "762b7edffbb9b7ba3e9ee0899d2c76f08d97aafb652280bd44dae4f9e7e65601",
+    "general_subspace_core.py": "f249862d2fcd482d2299d9b20b8ce6bd2d5dabfe41c4bf53891818fd3aad3382"
+  },
+  "dtype": "float64",
+  "shape": [
+    8192,
+    4096,
+    16384,
+    128,
+    64
+  ],
+  "objective": "Half the average squared vector residual. Report mean squared error per feature, divided by 128. PCA sets an exact training reference.",
+  "settings": {
+    "methods": [
+      "fixed_sgd",
+      "switching_sgd",
+      "intrinsic_charts",
+      "lifted_frames",
+      "fixed_adam"
+    ],
+    "starts": [
+      31201,
+      31202,
+      31203,
+      31204
+    ],
+    "validation_starts": [
+      31101,
+      31102
+    ],
+    "evaluation_steps": 12000,
+    "tuning_steps": 2000,
+    "marks": [
+      0,
+      100,
+      500,
+      1000,
+      2000,
+      4000,
+      6000,
+      8000,
+      10000,
+      12000
+    ],
+    "batch_size": 256,
+    "SGD_rates_over_max_training_eigenvalue": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "adam_rates": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "schedules": "All rates multiplied by (1+(step-1)/1000)^(-0.75). Minibatch randomness, initialization, graph pivots, switch threshold 2, QR retractions and Adam parameters from the previous study.",
+    "selection": "Smallest rate within 1e-10 of minimum median validation MSE on two tuning starts per corpus and base and rule. Pair1 reuses pair0 rates. Native Euclidean and Adam arms are tuned separately. All intrinsic charts reuse the lift choice. The lift fits once per physical start.",
+    "groups": {
+      "pair0": "Original PCA coordinates, adjacent pairs used only for initialization.",
+      "pair1": "Same with pi/8 rotation within each pair.",
+      "native": "Original hidden neuron axes with same physical starting projector."
+    }
+  },
+  "reporting": "Aggregate pair0 and pair1 equally within each physical start, then average starts and bases equally by corpus. Show native separately. Report absolute MSE, relative reduction 100*(1-mean method/mean fixed), paired wins, switch counts, gradient and coordinate growth. All starts and negative results retained.",
+  "scope": "Exploratory follow-up on the same previously used held-out pools. Keep test arrays out of selection and fitting. Freeze endpoints before scoring."
+}

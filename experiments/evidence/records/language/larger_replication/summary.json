@@ -1,0 +1,773 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "dataset": "shakespeare",
+      "method": "fixed_sgd",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        }
+      ],
+      "mean_test_nll": 2.6191936292605402,
+      "geometric_mean_test_perplexity": 13.724651964009173,
+      "mean_test_accuracy_percent": 32.07855224609375,
+      "paired_test_nll_difference": 0.0,
+      "paired_perplexity_percent_change": 0.0,
+      "paired_accuracy_percentage_point_change": 0.0,
+      "paired_nll_wins": 0,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.05329100627810207,
+      "maximum_peak_coordinate": 15.206859449582208,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    },
+    {
+      "dataset": "shakespeare",
+      "method": "switching_sgd",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.023469235038679703,
+          "perplexity_percent_change": -2.3195974455352175,
+          "accuracy_percentage_point_change": 0.3021240234375
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.03683019023978934,
+          "perplexity_percent_change": -3.6160209142724136,
+          "accuracy_percentage_point_change": 0.9674072265625
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.02017747795350161,
+          "perplexity_percent_change": -1.9975274911364698,
+          "accuracy_percentage_point_change": 0.089263916015625
+        }
+      ],
+      "mean_test_nll": 2.5923679948498837,
+      "geometric_mean_test_perplexity": 13.361373835897213,
+      "mean_test_accuracy_percent": 32.531483968098954,
+      "paired_test_nll_difference": -0.026825634410656884,
+      "paired_perplexity_percent_change": -2.646902297155551,
+      "paired_accuracy_percentage_point_change": 0.4529317220052083,
+      "paired_nll_wins": 23,
+      "paired_nll_losses": 1,
+      "median_final_training_gradient": 0.05116756621383437,
+      "maximum_peak_coordinate": 1.4999973821820312,
+      "total_chart_changes": 1093,
+      "runs_with_chart_changes": 24
+    },
+    {
+      "dataset": "shakespeare",
+      "method": "intrinsic_charts",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.024345042303247244,
+          "perplexity_percent_change": -2.405109200324375,
+          "accuracy_percentage_point_change": 0.25634765625
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.06907746719711239,
+          "perplexity_percent_change": -6.674561932324176,
+          "accuracy_percentage_point_change": 1.91192626953125
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.07663168315544538,
+          "perplexity_percent_change": -7.376906275465023,
+          "accuracy_percentage_point_change": 1.57623291015625
+        }
+      ],
+      "mean_test_nll": 2.562508898375272,
+      "geometric_mean_test_perplexity": 12.968312713368883,
+      "mean_test_accuracy_percent": 33.32672119140625,
+      "paired_test_nll_difference": -0.05668473088526834,
+      "paired_perplexity_percent_change": -5.510808234873121,
+      "paired_accuracy_percentage_point_change": 1.2481689453125,
+      "paired_nll_wins": 24,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.06877051356862358,
+      "maximum_peak_coordinate": 0.9999999961482577,
+      "total_chart_changes": 113172,
+      "runs_with_chart_changes": 24
+    },
+    {
+      "dataset": "shakespeare",
+      "method": "lifted_spheres",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.02434504230324719,
+          "perplexity_percent_change": -2.4051092003243695,
+          "accuracy_percentage_point_change": 0.25634765625
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.06907746719711244,
+          "perplexity_percent_change": -6.674561932324181,
+          "accuracy_percentage_point_change": 1.91192626953125
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.07663168934781267,
+          "perplexity_percent_change": -7.376906849021235,
+          "accuracy_percentage_point_change": 1.57623291015625
+        }
+      ],
+      "mean_test_nll": 2.5625088963111495,
+      "geometric_mean_test_perplexity": 12.968312686600695,
+      "mean_test_accuracy_percent": 33.32672119140625,
+      "paired_test_nll_difference": -0.05668473294939077,
+      "paired_perplexity_percent_change": -5.510808429910381,
+      "paired_accuracy_percentage_point_change": 1.2481689453125,
+      "paired_nll_wins": 24,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.06877063091527327,
+      "maximum_peak_coordinate": 1.0,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    },
+    {
+      "dataset": "shakespeare",
+      "method": "fixed_adam",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.006794614027851031,
+          "perplexity_percent_change": -0.6771582830178955,
+          "accuracy_percentage_point_change": 0.1434326171875
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.029553915944995346,
+          "perplexity_percent_change": -2.9121469603410657,
+          "accuracy_percentage_point_change": 1.136016845703125
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": 0.01935050786367576,
+          "perplexity_percent_change": 1.9538942413247014,
+          "accuracy_percentage_point_change": -0.632476806640625
+        }
+      ],
+      "mean_test_nll": 2.613527621890817,
+      "geometric_mean_test_perplexity": 13.64710787497802,
+      "mean_test_accuracy_percent": 32.29420979817708,
+      "paired_test_nll_difference": -0.00566600736972354,
+      "paired_perplexity_percent_change": -0.5649985823648137,
+      "paired_accuracy_percentage_point_change": 0.21565755208333334,
+      "paired_nll_wins": 17,
+      "paired_nll_losses": 7,
+      "median_final_training_gradient": 0.05148133327399408,
+      "maximum_peak_coordinate": 131.7532964041611,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    },
+    {
+      "dataset": "wikitext2",
+      "method": "fixed_sgd",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": 0.0,
+          "perplexity_percent_change": 0.0,
+          "accuracy_percentage_point_change": 0.0
+        }
+      ],
+      "mean_test_nll": 2.2429430432048085,
+      "geometric_mean_test_perplexity": 9.42101698738103,
+      "mean_test_accuracy_percent": 37.7716064453125,
+      "paired_test_nll_difference": 0.0,
+      "paired_perplexity_percent_change": 0.0,
+      "paired_accuracy_percentage_point_change": 0.0,
+      "paired_nll_wins": 0,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.02739348408717964,
+      "maximum_peak_coordinate": 11.416550562034033,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    },
+    {
+      "dataset": "wikitext2",
+      "method": "switching_sgd",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.024293206535439482,
+          "perplexity_percent_change": -2.4000501631072524,
+          "accuracy_percentage_point_change": 0.799560546875
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.024787691523277033,
+          "perplexity_percent_change": -2.4482999427362966,
+          "accuracy_percentage_point_change": 0.74920654296875
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.02205214944761391,
+          "perplexity_percent_change": -2.1810778306510805,
+          "accuracy_percentage_point_change": 0.3387451171875
+        }
+      ],
+      "mean_test_nll": 2.219232027369365,
+      "geometric_mean_test_perplexity": 9.200262602239958,
+      "mean_test_accuracy_percent": 38.40077718098958,
+      "paired_test_nll_difference": -0.023711015835443477,
+      "paired_perplexity_percent_change": -2.343211836224907,
+      "paired_accuracy_percentage_point_change": 0.6291707356770834,
+      "paired_nll_wins": 24,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.011972622396590622,
+      "maximum_peak_coordinate": 1.4999998974002262,
+      "total_chart_changes": 946,
+      "runs_with_chart_changes": 24
+    },
+    {
+      "dataset": "wikitext2",
+      "method": "intrinsic_charts",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.025788567148355312,
+          "perplexity_percent_change": -2.5458882164997036,
+          "accuracy_percentage_point_change": 0.7568359375
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.026537560738149002,
+          "perplexity_percent_change": -2.6188533928888162,
+          "accuracy_percentage_point_change": 0.745391845703125
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.023292433979969995,
+          "perplexity_percent_change": -2.302325920181404,
+          "accuracy_percentage_point_change": 0.411224365234375
+        }
+      ],
+      "mean_test_nll": 2.217736855915984,
+      "geometric_mean_test_perplexity": 9.186516910876897,
+      "mean_test_accuracy_percent": 38.409423828125,
+      "paired_test_nll_difference": -0.02520618728882477,
+      "paired_perplexity_percent_change": -2.489116374784545,
+      "paired_accuracy_percentage_point_change": 0.6378173828125,
+      "paired_nll_wins": 24,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.015367670415682991,
+      "maximum_peak_coordinate": 0.9999999951214227,
+      "total_chart_changes": 65988,
+      "runs_with_chart_changes": 24
+    },
+    {
+      "dataset": "wikitext2",
+      "method": "lifted_spheres",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.025788567148355312,
+          "perplexity_percent_change": -2.5458882164997036,
+          "accuracy_percentage_point_change": 0.7568359375
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.02653756073814917,
+          "perplexity_percent_change": -2.6188533928888327,
+          "accuracy_percentage_point_change": 0.745391845703125
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.023292433979969995,
+          "perplexity_percent_change": -2.302325920181404,
+          "accuracy_percentage_point_change": 0.411224365234375
+        }
+      ],
+      "mean_test_nll": 2.217736855915984,
+      "geometric_mean_test_perplexity": 9.186516910876897,
+      "mean_test_accuracy_percent": 38.409423828125,
+      "paired_test_nll_difference": -0.025206187288824827,
+      "paired_perplexity_percent_change": -2.4891163747845497,
+      "paired_accuracy_percentage_point_change": 0.6378173828125,
+      "paired_nll_wins": 24,
+      "paired_nll_losses": 0,
+      "median_final_training_gradient": 0.015367670415683082,
+      "maximum_peak_coordinate": 1.0,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    },
+    {
+      "dataset": "wikitext2",
+      "method": "fixed_adam",
+      "cases": 24,
+      "base_results": [
+        {
+          "base_seed": 31001,
+          "paired_cases": 8,
+          "test_nll_difference": -0.009396122343272029,
+          "perplexity_percent_change": -0.9352116720983372,
+          "accuracy_percentage_point_change": 0.397491455078125
+        },
+        {
+          "base_seed": 31002,
+          "paired_cases": 8,
+          "test_nll_difference": -0.011835759948475022,
+          "perplexity_percent_change": -1.1765992861793315,
+          "accuracy_percentage_point_change": 0.341033935546875
+        },
+        {
+          "base_seed": 31003,
+          "paired_cases": 8,
+          "test_nll_difference": -0.007461591952352298,
+          "perplexity_percent_change": -0.7433823383953185,
+          "accuracy_percentage_point_change": 0.03509521484375
+        }
+      ],
+      "mean_test_nll": 2.233378551790109,
+      "geometric_mean_test_perplexity": 9.331339295681786,
+      "mean_test_accuracy_percent": 38.02947998046875,
+      "paired_test_nll_difference": -0.009564491414699783,
+      "paired_perplexity_percent_change": -0.9518897144476423,
+      "paired_accuracy_percentage_point_change": 0.25787353515625,
+      "paired_nll_wins": 23,
+      "paired_nll_losses": 1,
+      "median_final_training_gradient": 0.026603104512320615,
+      "maximum_peak_coordinate": 132.91737444360274,
+      "total_chart_changes": 0,
+      "runs_with_chart_changes": 0
+    }
+  ],
+  "results_sha256": "0ef43bdd33a3cab95959205e93e76a303a475cf7445f4f66e07a5797bb313de4",
+  "theorem": {
+    "case_count": 18,
+    "verified_region_count": 17,
+    "verified_observed_trajectory_entry_count": 0,
+    "uncompleted_optional_refinements": 0,
+    "checks_sha256": "148234accad5912e42e67768a95a86a6b42ae340cd991a4ef66562939b28bee7",
+    "cases": [
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31001,
+        "block_index": 2,
+        "numerical": {
+          "transverse_gradient_norm": 1.0481879927751207e-16,
+          "normal_gradient": -0.2037816972961444,
+          "smallest_transverse_eigenvalue": 0.00036118375482120397
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 12.50686749731611,
+          "certified_region_minimum_absolute_normal_coordinate": 3.934358125279763e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31001,
+        "block_index": 1,
+        "numerical": {
+          "transverse_gradient_norm": 3.1097048233935707e-16,
+          "normal_gradient": 0.06512942356049374,
+          "smallest_transverse_eigenvalue": 0.0004790240145131216
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 12.50686749731611,
+          "certified_region_minimum_absolute_normal_coordinate": 1.1901487505136165e+20,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31001,
+        "block_index": 21,
+        "numerical": {
+          "transverse_gradient_norm": 6.836363857101263e-15,
+          "normal_gradient": 0.011865645826894353,
+          "smallest_transverse_eigenvalue": 0.00017268073267556828
+        },
+        "verified": false,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "status": "No invariant region was certified; trajectory entry is unverified."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31002,
+        "block_index": 57,
+        "numerical": {
+          "transverse_gradient_norm": 1.159083839499364e-16,
+          "normal_gradient": 0.004637356012789783,
+          "smallest_transverse_eigenvalue": 0.00012727924050605572
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 4.679402684745735,
+          "certified_region_minimum_absolute_normal_coordinate": 2.325477657809433e+16,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31002,
+        "block_index": 42,
+        "numerical": {
+          "transverse_gradient_norm": 6.778526499809797e-16,
+          "normal_gradient": -0.0038073132032527303,
+          "smallest_transverse_eigenvalue": 0.00012083838149234074
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 4.679402684745735,
+          "certified_region_minimum_absolute_normal_coordinate": 2.199321053893343e+16,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31002,
+        "block_index": 6,
+        "numerical": {
+          "transverse_gradient_norm": 7.213752512225668e-14,
+          "normal_gradient": 0.00861113697570312,
+          "smallest_transverse_eigenvalue": 0.0003544448935251469
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 4.679402684745735,
+          "certified_region_minimum_absolute_normal_coordinate": 1.8741871376154833e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31003,
+        "block_index": 10,
+        "numerical": {
+          "transverse_gradient_norm": 5.752450018738084e-16,
+          "normal_gradient": 0.01871849015295674,
+          "smallest_transverse_eigenvalue": 0.0002693362290415064
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 6.995336044104982,
+          "certified_region_minimum_absolute_normal_coordinate": 3.098027625140079e+20,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31003,
+        "block_index": 12,
+        "numerical": {
+          "transverse_gradient_norm": 4.719837832029904e-16,
+          "normal_gradient": -0.0028336760032093467,
+          "smallest_transverse_eigenvalue": 0.00045638649601345294
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 6.995336044104982,
+          "certified_region_minimum_absolute_normal_coordinate": 1.4809257550113774e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "shakespeare",
+        "base_seed": 31003,
+        "block_index": 21,
+        "numerical": {
+          "transverse_gradient_norm": 2.098569164781942e-16,
+          "normal_gradient": -0.00690809578964641,
+          "smallest_transverse_eigenvalue": 0.00039909229362034243
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 6.995336044104982,
+          "certified_region_minimum_absolute_normal_coordinate": 5.303798748397561e+18,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31001,
+        "block_index": 3,
+        "numerical": {
+          "transverse_gradient_norm": 1.052453077790814e-15,
+          "normal_gradient": 0.09785926849661167,
+          "smallest_transverse_eigenvalue": 0.0004967970178762189
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 11.98791790249622,
+          "certified_region_minimum_absolute_normal_coordinate": 4.783883408279979e+24,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31001,
+        "block_index": 14,
+        "numerical": {
+          "transverse_gradient_norm": 1.1287690001382463e-16,
+          "normal_gradient": 0.011437917988292655,
+          "smallest_transverse_eigenvalue": 0.00010198807773828978
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 11.98791790249622,
+          "certified_region_minimum_absolute_normal_coordinate": 1.7273096043841096e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31001,
+        "block_index": 42,
+        "numerical": {
+          "transverse_gradient_norm": 1.5056137453126546e-16,
+          "normal_gradient": 0.004014910888138287,
+          "smallest_transverse_eigenvalue": 7.540137699807729e-05
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 11.98791790249622,
+          "certified_region_minimum_absolute_normal_coordinate": 1.28654823104757e+18,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31002,
+        "block_index": 1,
+        "numerical": {
+          "transverse_gradient_norm": 8.899661302156815e-16,
+          "normal_gradient": 0.04174020759131117,
+          "smallest_transverse_eigenvalue": 0.00042644275339849547
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 10.263258055823869,
+          "certified_region_minimum_absolute_normal_coordinate": 2.4022252860285016e+22,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31002,
+        "block_index": 9,
+        "numerical": {
+          "transverse_gradient_norm": 9.515471686156798e-17,
+          "normal_gradient": 0.030808157465886485,
+          "smallest_transverse_eigenvalue": 0.00011124722770127605
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 10.263258055823869,
+          "certified_region_minimum_absolute_normal_coordinate": 4.374463190884233e+17,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31002,
+        "block_index": 41,
+        "numerical": {
+          "transverse_gradient_norm": 7.438182974405296e-17,
+          "normal_gradient": -0.012136714697492883,
+          "smallest_transverse_eigenvalue": 0.00017554918735136475
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 10.263258055823869,
+          "certified_region_minimum_absolute_normal_coordinate": 1.1638886428051365e+30,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31003,
+        "block_index": 4,
+        "numerical": {
+          "transverse_gradient_norm": 3.2007973715647554e-16,
+          "normal_gradient": -0.06554556719650591,
+          "smallest_transverse_eigenvalue": 0.0004538058380667995
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 9.364893198702411,
+          "certified_region_minimum_absolute_normal_coordinate": 9.041864871871413e+21,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31003,
+        "block_index": 5,
+        "numerical": {
+          "transverse_gradient_norm": 2.865484319078103e-16,
+          "normal_gradient": -0.0439968629489451,
+          "smallest_transverse_eigenvalue": 0.000406110294525221
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 9.364893198702411,
+          "certified_region_minimum_absolute_normal_coordinate": 1.1509743960927728e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      },
+      {
+        "dataset": "wikitext2",
+        "base_seed": 31003,
+        "block_index": 13,
+        "numerical": {
+          "transverse_gradient_norm": 2.680625285439438e-15,
+          "normal_gradient": 0.0071971219744542845,
+          "smallest_transverse_eigenvalue": 0.00031214382291409025
+        },
+        "verified": true,
+        "observed_trajectory": {
+          "entry_verified": false,
+          "observed_all_update_maximum_absolute_coordinate": 9.364893198702411,
+          "certified_region_minimum_absolute_normal_coordinate": 1.3502759415015516e+19,
+          "exclusion_from_this_region_verified": true,
+          "status": "Every stored finite-run iterate is excluded from this particular certified region by its coordinate bound.",
+          "scope": "This concerns the prescribed stochastic run and its fixed-chart full-batch continuation. It does not decide the asymptotic trajectory or entry into a larger invariant region."
+        },
+        "direct_refinement_complete": true
+      }
+    ]
+  },
+  "report_source_sha256": "6f35d2adf8d67fb841bca8ac7097bd4f99a8d3fa5b174df592e45726df8188ea",
+  "created_utc": "2026-12-10T07:49:28.603506+00:00"
+}

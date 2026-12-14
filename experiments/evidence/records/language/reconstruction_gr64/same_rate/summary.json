@@ -1,0 +1,46 @@
+{
+  "shakespeare": {
+    "paired": {
+      "fixed": 0.06702861398379334,
+      "switching": 0.0642055040076473,
+      "reduction_pct": 4.211798228184516,
+      "wins": 12,
+      "fits": 24,
+      "switched": 24,
+      "min_switches": 3,
+      "max_switches": 4
+    },
+    "native": {
+      "fixed": 0.06597306415454747,
+      "switching": 0.06427112453191319,
+      "reduction_pct": 2.5797492422776402,
+      "wins": 12,
+      "fits": 12,
+      "switched": 12,
+      "min_switches": 1,
+      "max_switches": 1
+    }
+  },
+  "wikitext2": {
+    "paired": {
+      "fixed": 0.06022683460998984,
+      "switching": 0.05739863304557528,
+      "reduction_pct": 4.6959160027737035,
+      "wins": 12,
+      "fits": 24,
+      "switched": 24,
+      "min_switches": 3,
+      "max_switches": 4
+    },
+    "native": {
+      "fixed": 0.05916964159742747,
+      "switching": 0.057537114342982254,
+      "reduction_pct": 2.7590622663433484,
+      "wins": 12,
+      "fits": 12,
+      "switched": 12,
+      "min_switches": 1,
+      "max_switches": 1
+    }
+  }
+}

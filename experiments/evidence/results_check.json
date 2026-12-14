@@ -1,0 +1,23 @@
+{
+  "verified_table_rows": 23,
+  "tables": 4,
+  "verified_pairs": 96,
+  "verified_neuron_charts": 24,
+  "verified_prediction_regions": 17,
+  "recorded_entries_into_verified_regions": 0,
+  "inputs_sha256": {
+    "output/pdf/boolq_reconstruction_paper_inputs.json": "5b5908aedf12c6f4d5a887546314a5e2437bb85a842cc9f4b0e5257d847484cc",
+    "language/feature_reconstruction/n4/analysis.json": "fb021331808ea12a31a024fdb0155dbd744a74314da78a1cb2330c94d83018b0",
+    "language/feature_reconstruction/n4/checkpoint_ratio_replay.json": "1a1b5234b1e46327bbc97508e3053eb9a56737d2bf73159d104ae38f8b1e135f",
+    "language/reconstruction_gr64/summary.json": "215b1539769b0143188d02ca109bb04cf2edc3df7db685dea5b7575ef86d6a3e",
+    "language/reconstruction_gr64/same_rate/summary.json": "a05a2d44e9890a58f6018e49b4cb5c8c473022430a8d26b8537bb121bf0c1363",
+    "language/reconstruction_gr64/certificates.json": "e20e9a83050dba3bc928d7d7279b396e0f1060e19d1220f6ed53acf92668f0fc",
+    "language/larger_replication/summary.json": "4ba39c40f55bfbbcbedff975d82faa82c025eca3bd76e9e17741ecc84dfc5ce3",
+    "language/larger_replication/theorem_checks.json": "148234accad5912e42e67768a95a86a6b42ae340cd991a4ef66562939b28bee7",
+    "additional_projection_learning_results.json": "86f4a67e25eca2d7000e96d2b03decef3f9f431ad6dda0979dff4d8219878f65",
+    "long_quiver_learning_results.json": "e4afd14eaa471e40b2278f4e4437391a7ebc4c382d38a993ccffd5c166cf9775",
+    "additional_data_results.json": "fe202a005f1ea8f9d1efb0c960e665956ff1f27b9f11a915ac268e3da06e3c99",
+    "air_quality_results.json": "3425a64cd45b224908e3cd860096f6126154c203d70e03a6a8cf7a52bb5f9011",
+    "output/pdf/divergence_diagnostic_paper_inputs.json": "57ec1d4ccbc44aec1e3511f901418c2d524c536b9a75e7138cd5cd9a855e628b"
+  }
+}

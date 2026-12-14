@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "dimensions": [
+    4,
+    8
+  ],
+  "updates": 100000,
+  "selection": "At 20000 updates, full-fitting gradient >=0.05 and coordinate norm at least 1.2 times its initial value.",
+  "status": "Exploratory rule specified after inspecting n4 outcomes; selection code uses training diagnostics only. All qualifying cases included; not an independent confirmatory sample.",
+  "branches": [
+    "fixed",
+    "atlas_flat",
+    "atlas_intrinsic",
+    "sphere"
+  ],
+  "comparison": "Every branch starts at exactly the fixed-chart 20000-update predictor, reuses future batches and retains the fixed-chart eta0 and original step counter."
+}

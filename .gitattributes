@@ -1,0 +1,3 @@
+# Several numerical records and Lean files are checked by SHA-256.
+# Keep their original bytes when a checkout crosses operating systems.
+* -text

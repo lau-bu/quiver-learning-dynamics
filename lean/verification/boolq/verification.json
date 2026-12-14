@@ -1,0 +1,29 @@
+{
+  "files": {
+    "BoolQRows.lean": "48d822338ad33108e003d3a77b6b5f27991b2633723b627971c2ed952f5a21ed",
+    "BoolQExample.lean": "d32d49fe192ab0c854b6d16611f08da5a51de5be314e4f1a9a153e52e6523b0f",
+    "CheckRows.lean": "4dfe75664247bcb13f0d39ba7439189dc096bbb9a979d2425387d9398ad1ba91",
+    "verification/boolq/rows.txt": "f0d7cb783da1aa124c90cf460ca9dfcbb23869c66eb3eebbfd140f82fed10c39",
+    "verification/audit.json": "70b36c6b068492039db9c629a23ee779b042c22665868dc0583d6df341c57541"
+  },
+  "axioms": {
+    "Divergence.BoolQRows.passed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "passed._native.native_decide.ax_1_1"
+    ],
+    "Divergence.BoolQRows.fitting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Divergence.BoolQRows.corollary_nine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound",
+      "passed._native.native_decide.ax_1_1"
+    ]
+  },
+  "compiler_evaluation": "passed._native.native_decide.ax_1_1"
+}

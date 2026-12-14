@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+lean/lake-manifest.json
+.DS_Store
+Thumbs.db
+experiments/synthetic/tmp/
+experiments/synthetic/language/divergence_monitor/
+experiments/synthetic/compact_sgd_results.json
+experiments/synthetic/synthetic_results.json
+experiments/synthetic/paper_figures/*
+!experiments/synthetic/paper_figures/.gitkeep

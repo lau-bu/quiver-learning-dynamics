@@ -1,0 +1,11 @@
+'Divergence.BoxCheck.bounds' depends on axioms: [propext, bounds._native.native_decide.ax_1_1]
+'Divergence.PaperCheck.bounds' depends on axioms: [propext, bounds._native.native_decide.ax_1_1]
+'Divergence.BoxExample.run16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoolQRows.passed._native.native_decide.ax_1_1,
+ PaperCheck.bounds._native.native_decide.ax_1_1]
+'Divergence.BoxExample.alternate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BoxCheck.bounds._native.native_decide.ax_1_1]

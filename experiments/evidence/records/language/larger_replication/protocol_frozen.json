@@ -1,0 +1,245 @@
+{
+  "protocol_version": 1,
+  "study": "Larger replication: width256,128 coupled projective lines,32768 training targets; Theorem1 conditions checked separately",
+  "design_status": "FROZEN before production base training, validation fitting, or new test scoring",
+  "datasets": {
+    "shakespeare": {
+      "source": "language/shakespeare.txt",
+      "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "split_rule": "Contiguous byte prefixes: train=[0,floor(.8*N)), validation=[floor(.8*N),floor(.9*N)), test=[floor(.9*N),N). Treat each split independently and exclude its first32 target positions.",
+      "data_seed": 42001,
+      "scope": "Previously studied corpus and held-out text; reuse existing validation/test targets; no fresh-test claim."
+    },
+    "wikitext2": {
+      "source": "Salesforce/wikitext, wikitext-2-raw-v1, official train/validation/test splits",
+      "repository_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "source_manifest": "language/overnight/data/wikitext2_source/acquisition_log.json",
+      "split_rule": "Preserve the official splits and converted text order. Eligible targets require all32 context bytes and the target byte within the same recognized top-level article segment. Save segment boundaries, eligible-target counts, converted-file hashes, and actual sampled target indices.",
+      "article_boundary_rule": "A top-level heading is a complete line beginning and ending with one equals sign separated from its title by whitespace; nested headings beginning with two or more equals signs are not new articles. The archived conversion and eligibility implementation defines the exact byte-level rule.",
+      "data_seed": 42002,
+      "scope": "Previously studied corpus and held-out text; reuse existing validation/test targets; no fresh-test claim."
+    }
+  },
+  "data_sampling": {
+    "unit": "UTF-8 byte, with vocabulary IDs0 through255; report NLL in nats/byte and top-1 next-byte accuracy",
+    "context": 32,
+    "rng": "default_rng(42001 for Shakespeare,42002 for WikiText-2); training targets sampled without replacement; validation/test indices reused exactly from prior data_state.npz",
+    "draw_order": [
+      "adapter_train"
+    ],
+    "adapter_train_count": 32768,
+    "validation_count": 4096,
+    "test_count": 16384,
+    "sampling": "32768 training targets shared across all methods/base seeds; validation4096 and test16384 are the previously studied fixed pools.",
+    "base_validation": "The prior fixed4096 validation targets select base checkpoints and step sizes.",
+    "base_training": "Uniform sampling with replacement from all eligible training targets, independently of the fixed32768 adapter-training subset; preserve split/article boundaries."
+  },
+  "base_model": {
+    "seeds": [
+      31001,
+      31002,
+      31003
+    ],
+    "count": 6,
+    "architecture": "Concatenate32 learned16-dimensional byte embeddings; affine256-dimensional tanh hidden layer; affine256-logit output.",
+    "context": 32,
+    "embedding_dimension": 16,
+    "hidden_dimension": 256,
+    "vocabulary_size": 256,
+    "initialization": "Independent zero-mean Gaussian entries: embedding standard deviation .2; hidden-weight variance1/(context*embedding_dimension); output-weight variance1/hidden_dimension. Both bias vectors start at zero. Save initialization seeds and the exact implementation hash.",
+    "optimizer": "Adam",
+    "updates": 30000,
+    "batch_size": 256,
+    "learning_rate_max": 0.002,
+    "learning_rate_min": 0.0002,
+    "warmup_updates": 100,
+    "learning_rate_schedule": "For1<=s<=100, lr=.002*s/100. For100<s<=30000, lr=.0002+(.002-.0002)*(1+cos(pi*(s-100)/(30000-100)))/2.",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0,
+    "gradient_clipping": false,
+    "validation_every_updates": 1000,
+    "checkpoint_selection": "Choose the checkpoint with smallest fixed-validation NLL among updates1000,2000,...,30000. NLL ties within1e-10 are resolved in favor of the earliest checkpoint. Retain the full validation trace and selected checkpoint/hash.",
+    "retain_all_seeds": true,
+    "test_access": "Do not evaluate test predictions during base training or checkpoint selection. Constructing frozen test hidden activations is allowed; test scoring remains locked until all adapter settings and continuation cases are frozen.",
+    "parameter_count": 201216
+  },
+  "compact_model": {
+    "block_counts": [
+      128
+    ],
+    "principal_directions": "PCA of centered hidden features on32768 training examples only, decreasing variance, deterministic largest-entry-positive column signs; save actual full256-direction basis.",
+    "blocks": "All128 disjoint pairs of256 principal directions; one learned line per pair.",
+    "predictor": "Frozen hidden row times sum_b U_b u_b u_b^T U_b^T, then frozen output weights/bias; all128 line factors learned jointly.",
+    "parameter_space": "(RP^1)^B, with normalized lift(S^1)^B and independent sign equivalence in each factor",
+    "metric": "Product metric sum_b dtheta_b^2, induced by unit-circle tangent norms",
+    "loss": "Exact finite-training-set mean softmax negative log-likelihood; shared softmax couples the blocks",
+    "interpolation": "No spline or interpolated gradients in tuning, main evaluation, or deterministic continuation.",
+    "retained_hidden_rank": 128
+  },
+  "adapter_optimization": {
+    "methods": [
+      "fixed_sgd",
+      "switching_sgd",
+      "intrinsic_charts",
+      "lifted_spheres",
+      "fixed_adam"
+    ],
+    "tuning_rules": [
+      "fixed_sgd",
+      "switching_sgd",
+      "lifted_spheres",
+      "fixed_adam"
+    ],
+    "tuning_seeds": [
+      31101,
+      31102
+    ],
+    "evaluation_seeds": [
+      31201,
+      31202,
+      31203,
+      31204
+    ],
+    "chart_orientations_radians": [
+      0.0,
+      0.39269908169872414
+    ],
+    "chart_orientation_names": [
+      "0",
+      "pi/8"
+    ],
+    "tuning_orientation_radians": 0.0,
+    "initial_models": "Independent uniformly sampled line angles in[-pi/2,pi/2), one per block. Reuse the same physical angles for all methods and both chart orientations at each corpus/base-seed/B/start-seed combination. Archive the angles and RNG recipes.",
+    "initial_chart": "In each block choose the larger-magnitude component as denominator in the frame rotated by the prescribed chart orientation; ties choose the first component. Store every pivot orientation.",
+    "batch_size": 256,
+    "batch_sampling": "Uniform with replacement from32768 fixed training targets; identical minibatches across methods and orientations.",
+    "tuning_updates": 5000,
+    "evaluation_updates": 20000,
+    "sgd_initial_step_candidates": [
+      0.1,
+      0.3,
+      1.0
+    ],
+    "adam_initial_step_candidates": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "step_schedule": "eta_t=eta0*(1+t/1000)^(-0.75), t=0,...,updates-1, with t reset at the start of each fit. Apply this outer step schedule to both SGD and the fixed-chart Adam control.",
+    "decay_timescale": 1000,
+    "decay_exponent": 0.75,
+    "early_stopping": false,
+    "step_selection": "Separately for each corpus/base-seed/B/update rule, minimize median validation NLL of the two tuning endpoints at orientation0. Choose the smaller eta0 among scores within1e-10 of the minimum. Apply the selected eta0 to both evaluation orientations. intrinsic_charts reuses the lifted_spheres choice; no independent intrinsic-chart tuning.",
+    "fixed_sgd": "In the original graph chart z_b=tan(theta_b-p_b), update z_b by -eta_t*g_b/(1+z_b^2); never change its pivot orientations.",
+    "switching_sgd": "Apply the same Euclidean chart gradient rule. After the simultaneous update, if|z_b|>1.5 change p_b to p_b+pi/2 and z_b to-1/z_b. This changes representation and preserves the predictor; ordinary Euclidean chart metrics are not claimed to form one global metric.",
+    "switch_threshold": 1.5,
+    "intrinsic_charts": "With all g_b evaluated at the old model on the common minibatch, update homogeneous coordinates [1:z_b] to[1+eta_t*z_b*g_b:z_b-eta_t*g_b], then choose the larger-magnitude denominator. Update all blocks simultaneously.",
+    "lifted_spheres": "Use the same g_b and simultaneous normalized tangent steps on every unit-circle factor. This is the same product-metric update as intrinsic_charts; test paired predictor/projector agreement.",
+    "fixed_adam": "Apply standard bias-corrected Adam to the Euclidean gradients in the fixed original ratio charts; beta1=.9, beta2=.999, epsilon=1e-8, no weight decay or gradient clipping. Start moments at zero for each fit, retain original pivots, and use the prescribed outer step schedule.",
+    "model_identity": "Every method has the same frozen base, PCA directions, objective, training pool, initial represented model, and paired batch stream."
+  },
+  "deterministic_continuation": {
+    "case_count": 6,
+    "selection": "One case per corpus/base/B by largest full-training NLL(fixed_sgd)-NLL(lifted_spheres) among eight fixed starts/orientations. Keep all six, including negative gaps. Ties1e-10: orientation0 then smallest start seed. No held-out selection.",
+    "selection_ties": "Within1e-10 of the maximum gap, choose orientation0 before pi/8 and then the smallest start seed.",
+    "selection_uses_test": false,
+    "precontinuation": "250 full-batch Armijo Euclidean steps from selected fixed-SGD endpoint, retaining original pivots.",
+    "branches": [
+      "fixed_sgd",
+      "switching_sgd",
+      "intrinsic_charts",
+      "lifted_spheres"
+    ],
+    "branch_start": "Fork all four branches from the same represented endpoint of the precontinuation. The fixed branch retains original chart/pivots; the switching branch first chooses the larger-magnitude denominator while preserving the predictor; the two intrinsic branches use equivalent normalized representatives.",
+    "branch_budgets": "Each branch: up to500 accepted full-batch updates and4000 trial-loss calls; exact shared represented start after precontinuation.",
+    "precontinuation_accepted_update_budget": 250,
+    "branch_accepted_update_budget": 500,
+    "trial_loss_budget_per_stage": 4000,
+    "euclidean_cap": "Use the selected fixed_sgd eta0 for BOTH fixed and switching Euclidean branches, isolating the effect of changing charts rather than retuning their step cap.",
+    "intrinsic_cap": "Use the selected lifted_spheres eta0 for both intrinsic branches.",
+    "gradient": "Exact full gradient on all32768 training targets.",
+    "line_search": {
+      "armijo_coefficient": 0.0001,
+      "shrink": 0.5,
+      "max_backtracks": 60,
+      "floating_loss_tolerance_relative": 1e-14
+    },
+    "armijo_slopes": "Squared Euclidean ratio-gradient norm for both flat-chart branches; squared product-metric angular-gradient norm for intrinsic branches.",
+    "step_rule": "Reset each trial to its fixed cap; reduce by the shrink factor until the required Armijo decrease holds, up to1e-14*max(1,abs(current_loss)). Accepted steps may vary; there is no polynomial step decay in this full-batch diagnostic.",
+    "early_stopping_intrinsic_gradient_norm": 1e-06,
+    "status_reporting": "Record accepted steps, all trial-loss calls, gradient evaluations, stationary/update-budget/trial-budget/line-search-failure status, and actual runtime. Stage limits are maxima, not claimed completed update counts.",
+    "maximum_fullbatch_accepted_updates": 13500,
+    "interpretation": "Finite coupled trajectories and matched rescue branches; mathematical conditions checked independently by the boundary audit."
+  },
+  "counts": {
+    "base_fits": 6,
+    "adapter_tuning_fits": 144,
+    "adapter_evaluation_records": 240,
+    "deterministic_continuation_cases": 6,
+    "deterministic_continuation_stages": 30,
+    "count_formulas": "Tuning6*4rules*3rates*2starts; evaluation6*2orientations*4starts*5methods; continuation6*(1+4)."
+  },
+  "evaluation": {
+    "primary_endpoint": "Paired test NLL at update20000, averaged within each base over four starts and two orientations, then equally over three bases per corpus.",
+    "aggregation": "For each corpus, average paired differences over four starts and two orientations within each base; then report mean and all three base effects. One block count,B=128. Starts/orientations are not independent datasets.",
+    "secondary_metrics": [
+      "test perplexity exp(NLL)",
+      "top-1 next-byte accuracy",
+      "training and validation NLL",
+      "full-training intrinsic gradient norm",
+      "coordinate norms and maxima",
+      "pivot-coordinate magnitudes",
+      "chart transitions and predictor drift",
+      "represented-projector differences",
+      "wall time and gradient/trial-loss counts"
+    ],
+    "reference_models": "Score the corresponding uncompressed frozen base on the same held-out targets after the test-access barrier is released.",
+    "test_access_barrier": "Freeze all six bases, tuning choices,240 endpoint fits,and six continuation selections before any test scoring. Theorem-check cases use training-only coordinate and derivative diagnostics.",
+    "retain_all_results": "Retain every corpus, base seed, block count, orientation, and start, including zero/negative continuation gains and optimizer failures. Do not choose a winning base, B, orientation, start, checkpoint, or dataset by test performance.",
+    "theorem_scope": "Direct intrinsic SGD on this smooth finite-data compact product, with unbiased bounded example gradients and the specified nonsummable/square-summable schedule, meets the compact-stationarity theorem assumptions in exact arithmetic. For B>1, analyticity alone does not establish a finite critical set. Minibatch oscillations are not classified as divergence."
+  },
+  "runtime_and_provenance": {
+    "maximum_active_run_seconds": 21600,
+    "bound": "Six-hour cumulative production wall-time budget, plus separate at-most-two-hour numerical/theorem-check budget. Checkpoints and ledgers survive resume. No silent extension.",
+    "on_bound": "Checkpoint the current state and exact remaining manifest, mark the study incomplete, and retain all completed results. Do not silently lower budgets, remove cases, claim full completion, or discard pending work.",
+    "resume_state": "Preserve parameters or compact representatives, chart pivots, optimizer moments, step/schedule counters, RNG state, completed selections, trial counters, and source/protocol/data hashes. Never retrain or retune a completed phase merely to recover from an I/O failure.",
+    "io": "Use bounded retries and resumable durable checkpoints in the synced workspace. Preserve frozen model-state and selection-file bytes across resume; distinguish any I/O-only runner revision from an unchanged optimization core.",
+    "prefreeze_benchmark": "Only before this protocol is frozen for scientific fits may the continuation update budget be reduced if a compute benchmark makes the six-hour plan infeasible. Record any such prospective revision and its reason; never revise from held-out scores.",
+    "required_artifacts": "Protocol/source hashes; source and converted corpus hashes; all sampled indices and article boundaries; base validation traces and checkpoint hashes; PCA bases; initial models and batch-stream recipes; tuning records and frozen choices; all evaluation endpoints/diagnostics; all continuation candidates/choices/traces; independent mathematical/numerical checks and final validation."
+  },
+  "theorem1_check": {
+    "scope": "Theorem1 is a gradient-flow statement for the full coupled finite-training loss. No SGD divergence conclusion is inferred from gradient flow alone.",
+    "candidate_selection": "After the selected fixed-SGD continuation branch (250 presteps plus up to500 branch steps), take its three largest absolute fixed-chart coordinates, ties by block index. Keep all18 candidate faces, including small coordinates or opposing derivative signs.",
+    "analysis": "Fix only the candidate angle to its exact missing chart line for the boundary restriction V; optimize all127 transverse angles jointly, starting from selected endpoint. This is an analysis of the objective, not a change to any training arm.",
+    "conditions": "Find a transverse stationary point with positive-definite Hessian and nonzero normal derivative. Attempt rigorous enclosures proving existence of a nearby exact transverse minimum, strict Hessian positivity, and uniform normal sign. Separate numerical candidates from verified conditions.",
+    "boundary_optimizer": "L-BFGS on periodic angular coordinates, maximum300 iterations per candidate; optional damped Newton refinement at most10 steps; checkpoint every accepted iterate.",
+    "verification": "Use directed interval bounds for transcendental functions and rounding-aware matrix operations, with a documented analytic enclosure. A floating-point positive eigenvalue alone is not a certificate.",
+    "relationship_to_runs": "Report separately whether a certified region exists for the objective and whether a stored original fixed-chart trajectory is verified to enter it; never infer entry from a nearby plotted point.",
+    "maximum_active_seconds": 7200,
+    "incomplete_status": "If bounds are inconclusive or budget exhausted, retain all numerical findings and identify exactly which hypotheses remain unverified; do not claim failure or truth of the theorem hypotheses from an inconclusive check.",
+    "mathematical_object": "Saved binary64 coefficient arrays A,H0,H1,O0,O1 are treated as exact real constants. Verified arithmetic encloses subsequent evaluations. Original fixed-chart centers are saved binary64 constants; their missing lines are defined exactly relative to those centers."
+  },
+  "checkpoint_policy": {
+    "base": "Exact optimizer/RNG checkpoint every1000 updates; heartbeat every100 updates.",
+    "adapter": "Exact optimizer/RNG checkpoint at0,100,500,and every1000 updates; preserve prior boundary rows on resume.",
+    "continuation": "Accepted full-batch iterates checkpointed every25 updates, with state and trial counters; exact resume from each saved iterate.",
+    "analysis": "Save every accepted boundary-optimizer iterate and its optimization state; save complete verification inputs, enclosures and remaining cases."
+  },
+  "frozen_base_source_sha256": {
+    "larger_replication_base.py": "d09dcfc73107f5f84722c8eb91c7e9c73a6836abfb181c51e6cd4ce1f50d4a05",
+    "larger_replication_runtime.py": "6f36d834d66b159b0b4d1775d5343ac9193cf9fe40d9e47723042e2421edd64e",
+    "train_larger_replication_bases.py": "16bfe2cea0cd3cf9ea9df31287ef3a9c65d6cdfb9e37de7d476eb9b603008f26",
+    "overnight_core.py": "3b80cf3850bf640f2d567400a1355a48a40ed5ce5dd1b435b5d2f161ff4b4744"
+  },
+  "later_phase_implementation": "Adapter and theorem-analysis implementations must match these frozen scientific settings, pass their checks, and archive exact sources before their first scientific use. No optimizer core or design setting may change from validation/test outcomes.",
+  "preproduction_checks_sha256": "1a065e7f4028b781cb9d074640989b4bdaa318216ab62102fd16299073fbfc0f",
+  "benchmark_sha256": "08e2de500767330ca338c07aa8af52d348521980e29152e36ef55a283f540cf6",
+  "parent_data_sha256": {
+    "shakespeare": "ca3c5350339caad653a622562e0e8f51b293b236626dd86f664de31f09ed147c",
+    "wikitext2": "0a3bf0aba58fd6445b36dfe258af5c5f4dfab15204b2cfc503bb82830c2ea6e2"
+  }
+}
