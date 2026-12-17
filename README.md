@@ -4,6 +4,7 @@ Siu-Cheong Lau, Boston University
 
 This repository accompanies the paper. It contains the [Lean formalization](lean/README.md), runnable synthetic experiments, and the numerical records and checks for Tables 1–4. The section and result numbers refer to the accompanying manuscript.
 
+[![Paperlane Lean: builds](https://pragyaangaur.dev/paperlane/lean/lau-bu/quiver-learning-dynamics.svg)](https://pragyaangaur.dev/paperlane/lean/lau-bu/quiver-learning-dynamics.html)
 ## Check the reported numbers
 
 Run these commands from the repository root with Python 3.10 or later. The checks use the Python standard library. Leave assertions enabled.
